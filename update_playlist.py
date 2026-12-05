@@ -179,6 +179,7 @@ def get_clean_playlist():
                     f'tvg-id="{tvg_id}" '
                     f'tvg-name="{clean_text(source_title)}" '
                     f'tvg-logo="{logo}" '
+                    f'x-open="browser" '
                     f'group-title="Live Events",'
                     f'{clean_text(source_title)}'
                 )
