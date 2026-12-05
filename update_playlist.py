@@ -64,7 +64,6 @@ def get_clean_playlist():
         if isinstance(data, str):
             data = json.loads(data)
 
-        # Validate API response
         if not isinstance(data, dict):
             raise ValueError(
                 f"Expected API dictionary, received {type(data).__name__}"
@@ -73,13 +72,10 @@ def get_clean_playlist():
         streams = data.get("streams", [])
 
         if not isinstance(streams, list):
-            raise ValueError(
-                "API streams field is not a list"
-            )
+            raise ValueError("API streams field is not a list")
 
         print(f"Retrieved {len(streams)} stream records.")
 
-        # Process streams
         for stream in streams:
 
             if not isinstance(stream, dict):
@@ -91,9 +87,7 @@ def get_clean_playlist():
                 "Live Match"
             )
 
-            league = clean_text(
-                stream.get("league")
-            )
+            league = clean_text(stream.get("league"))
 
             category = clean_text(
                 stream.get("category"),
@@ -103,17 +97,13 @@ def get_clean_playlist():
             logo = clean_text(
                 stream.get("thumbnail_url"),
                 default_logo
-            )
-
-            if not logo:
-                logo = default_logo
+            ) or default_logo
 
             tvg_id = tvg_id_map.get(
                 category,
                 "Live.Event.us"
             )
 
-            # Match the event naming style of tv.m3u
             display_title = (
                 f"[{league}] {title}"
                 if league else title
@@ -121,13 +111,13 @@ def get_clean_playlist():
 
             sources = []
 
-            # Primary source
+            # Primary event-specific embed URL
             main_url = stream.get("iframe")
 
             if isinstance(main_url, str) and main_url.strip():
                 sources.append(("Main", main_url.strip()))
 
-            # Additional sources
+            # Additional live sources
             additional_sources = stream.get(
                 "additional_sources", []
             )
@@ -140,14 +130,13 @@ def get_clean_playlist():
                 start=2
             ):
 
-                # Prevent .get() errors on string or invalid items
                 if not isinstance(extra, dict):
                     continue
 
                 extra_url = extra.get("url")
 
                 if (
-                    extra.get("live")
+                    extra.get("live") is True
                     and isinstance(extra_url, str)
                     and extra_url.strip()
                 ):
@@ -172,19 +161,24 @@ def get_clean_playlist():
                     f"{display_title} ({label})"
                 )
 
-                # Match the tv.m3u EXTINF structure
+                safe_title = clean_text(source_title)
+                safe_logo = clean_text(logo)
+
+                # Explicitly tell the app to open the
+                # event-specific embed URL in its browser.
                 playlist_lines.append(
                     f'#EXTINF:-1 '
                     f'tvg-chno="{channel_num}" '
                     f'tvg-id="{tvg_id}" '
-                    f'tvg-name="{clean_text(source_title)}" '
-                    f'tvg-logo="{logo}" '
+                    f'tvg-name="{safe_title}" '
+                    f'tvg-logo="{safe_logo}" '
                     f'x-open="browser" '
                     f'group-title="Live Events",'
-                    f'{clean_text(source_title)}'
+                    f'{safe_title}'
                 )
 
-                # Separate VLC options, no pipe characters
+                # Referer and User-Agent remain metadata,
+                # never destination URLs.
                 playlist_lines.append(
                     "#EXTVLCOPT:http-referrer=https://streamfree.top/"
                 )
@@ -193,10 +187,9 @@ def get_clean_playlist():
                     f"#EXTVLCOPT:http-user-agent={user_agent}"
                 )
 
-                # Stream URL on its own line
+                # Actual event-specific destination
                 playlist_lines.append(url)
 
-                # Blank line between entries
                 playlist_lines.append("")
 
                 channel_num += 1
@@ -220,6 +213,7 @@ def get_clean_playlist():
         print("--------------------------------")
         print("PLAYLIST UPDATED SUCCESSFULLY")
         print(f"Total entries: {len(seen_urls)}")
+        print("Browser mode: Enabled for all entries")
         print("Output file: playlist.m3u")
         print("--------------------------------")
 
