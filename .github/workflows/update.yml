@@ -1,10 +1,10 @@
+
 name: Update M3U Playlist
 
 on:
   schedule:
-    # Runs once a day at 12:00 UTC (adjust hour as needed)
     - cron: '0 12 * * *'
-  workflow_dispatch: # Allows you to trigger a manual update anytime with one click
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -12,23 +12,41 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          ref: ${{ github.ref }}
 
-      - name: Install dependencies and run script
+      - name: Check repository files
         run: |
-          pip install requests
-          python update_playlist.py
+          echo "Current directory:"
+          pwd
 
-      - name: Commit and push updated playlist
+          echo "Repository contents:"
+          ls -la
+
+          echo "Checking playlist:"
+          if [ ! -f "./playlist.m3u" ]; then
+            echo "ERROR: playlist.m3u is missing!"
+            exit 1
+          fi
+
+          echo "Playlist found!"
+
+      - name: Configure Git
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@https://github.com"
-          git add playlist.m3u
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update playlist.m3u" && git push)
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Commit and push playlist
+        run: |
+          git add -- playlist.m3u
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update playlist.m3u"
+            git push
+          else
+            echo "No changes to commit."
+          fi
