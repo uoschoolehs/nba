@@ -16,32 +16,36 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          ref: ${{ github.ref }}
+          python-version: '3.11'
 
-      - name: Check repository files
+      - name: Install dependencies
         run: |
-          echo "Current directory:"
-          pwd
+          pip install requests
 
-          echo "Repository contents:"
-          ls -la
+      - name: Update playlist
+        run: |
+          python update_playlist.py
 
-          echo "Checking playlist:"
-          if [ ! -f "./playlist.m3u" ]; then
-            echo "ERROR: playlist.m3u is missing!"
+      - name: Verify playlist
+        run: |
+          if [ ! -f playlist.m3u ]; then
+            echo "ERROR: playlist.m3u was not generated!"
             exit 1
           fi
 
-          echo "Playlist found!"
+          echo "Playlist successfully generated."
+          ls -lh playlist.m3u
+          head -n 5 playlist.m3u
 
-      - name: Configure Git
+      - name: Commit and push updated playlist
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-      - name: Commit and push playlist
-        run: |
           git add -- playlist.m3u
 
           if ! git diff --cached --quiet; then
