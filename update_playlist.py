@@ -15,8 +15,12 @@ def get_clean_playlist():
 
     headers = {
         "User-Agent": user_agent,
-        "Referer": "https://streamfree.top"
+        "Referer": "https://streamfree.top/"
     }
+
+    default_logo = (
+        "https://cdn-icons-png.flaticon.com/512/5351/5351486.png"
+    )
 
     tvg_id_map = {
         "soccer": "Soccer.Dummy.us",
@@ -28,11 +32,24 @@ def get_clean_playlist():
 
     playlist_lines = ["#EXTM3U"]
     seen_urls = set()
-    default_logo = "https://catbox.moe"
     channel_num = 1
 
+    def clean_text(value, default=""):
+        """Prevent quotes and newlines from breaking M3U attributes."""
+        if value is None:
+            return default
+
+        return (
+            str(value)
+            .replace('"', "'")
+            .replace("\r", " ")
+            .replace("\n", " ")
+            .strip()
+        )
+
     try:
-        # Request streams from the API
+        print("Connecting to stream API...")
+
         response = requests.get(
             f"{base_url}/streams",
             headers=headers,
@@ -47,62 +64,73 @@ def get_clean_playlist():
         if isinstance(data, str):
             data = json.loads(data)
 
-        # Accept either a dictionary or a list
-        if isinstance(data, list):
-            streams = data
-
-        elif isinstance(data, dict):
-            streams = data.get("streams", [])
-
-        else:
+        # Validate API response
+        if not isinstance(data, dict):
             raise ValueError(
-                f"Unexpected API response type: {type(data).__name__}"
+                f"Expected API dictionary, received {type(data).__name__}"
             )
+
+        streams = data.get("streams", [])
 
         if not isinstance(streams, list):
             raise ValueError(
-                "API response 'streams' field is not a list"
+                "API streams field is not a list"
             )
 
-        print(f"Found {len(streams)} stream records.")
+        print(f"Retrieved {len(streams)} stream records.")
 
-        # Process each stream
+        # Process streams
         for stream in streams:
 
             if not isinstance(stream, dict):
+                print("Skipping invalid stream record.")
                 continue
 
-            name = str(
-                stream.get("name") or "Live Match"
-            ).replace('"', "'")
+            title = clean_text(
+                stream.get("name"),
+                "Live Match"
+            )
 
-            league = str(
-                stream.get("league") or ""
-            ).replace('"', "'")
+            league = clean_text(
+                stream.get("league")
+            )
 
-            category = str(
-                stream.get("category") or ""
+            category = clean_text(
+                stream.get("category"),
+                "Sports"
             ).lower()
 
-            logo = stream.get("thumbnail_url") or default_logo
+            logo = clean_text(
+                stream.get("thumbnail_url"),
+                default_logo
+            )
+
+            if not logo:
+                logo = default_logo
 
             tvg_id = tvg_id_map.get(
                 category,
                 "Live.Event.us"
             )
 
-            prefix = f"[{league}] " if league else ""
+            # Match the event naming style of tv.m3u
+            display_title = (
+                f"[{league}] {title}"
+                if league else title
+            )
 
             sources = []
 
-            # Main stream
+            # Primary source
             main_url = stream.get("iframe")
 
             if isinstance(main_url, str) and main_url.strip():
-                sources.append(("STRMFREE", main_url))
+                sources.append(("Main", main_url.strip()))
 
             # Additional sources
-            additional_sources = stream.get("additional_sources", [])
+            additional_sources = stream.get(
+                "additional_sources", []
+            )
 
             if not isinstance(additional_sources, list):
                 additional_sources = []
@@ -112,70 +140,90 @@ def get_clean_playlist():
                 start=2
             ):
 
+                # Prevent .get() errors on string or invalid items
                 if not isinstance(extra, dict):
                     continue
 
                 extra_url = extra.get("url")
 
-                if extra.get("live") and isinstance(extra_url, str) and extra_url.strip():
-
-                    quality = extra.get("quality") or f"OP{idx}"
-
-                    sources.append(
-                        (f"STRMFREE {quality}", extra_url)
+                if (
+                    extra.get("live")
+                    and isinstance(extra_url, str)
+                    and extra_url.strip()
+                ):
+                    quality = clean_text(
+                        extra.get("quality"),
+                        f"Source {idx}"
                     )
 
-            # Add sources to playlist
-            for source_label, url in sources:
+                    sources.append(
+                        (quality, extra_url.strip())
+                    )
+
+            # Generate M3U entries
+            for label, url in sources:
 
                 if url in seen_urls:
                     continue
 
                 seen_urls.add(url)
 
-                display_title = (
-                    f"{prefix}{name} ({source_label})"
+                source_title = (
+                    f"{display_title} ({label})"
                 )
 
-                entry = (
-                    f'#EXTINF:-1 tvg-chno="{channel_num}" '
+                # Match the tv.m3u EXTINF structure
+                playlist_lines.append(
+                    f'#EXTINF:-1 '
+                    f'tvg-chno="{channel_num}" '
                     f'tvg-id="{tvg_id}" '
-                    f'tvg-name="{display_title}" '
+                    f'tvg-name="{clean_text(source_title)}" '
                     f'tvg-logo="{logo}" '
-                    f'group-title="Live Events",{display_title}\n'
-                    f'#EXTVLCOPT:http-referrer=https://streamfree.top\n'
-                    f'#EXTVLCOPT:http-user-agent={user_agent}\n'
-                    f'{url}\n'
+                    f'group-title="Live Events",'
+                    f'{clean_text(source_title)}'
                 )
 
-                playlist_lines.append(entry)
+                # Separate VLC options, no pipe characters
+                playlist_lines.append(
+                    "#EXTVLCOPT:http-referrer=https://streamfree.top/"
+                )
+
+                playlist_lines.append(
+                    f"#EXTVLCOPT:http-user-agent={user_agent}"
+                )
+
+                # Stream URL on its own line
+                playlist_lines.append(url)
+
+                # Blank line between entries
+                playlist_lines.append("")
 
                 channel_num += 1
 
-        # Do not overwrite the playlist with an empty result
+        # Never overwrite an existing playlist with empty results
         if not seen_urls:
             raise ValueError(
-                "No valid stream URLs found. Existing playlist preserved."
+                "No valid stream URLs found. "
+                "Existing playlist was not overwritten."
             )
 
-        # Write playlist
+        # Save playlist
         with open(
             "playlist.m3u",
             "w",
-            encoding="utf-8"
+            encoding="utf-8",
+            newline="\n"
         ) as f:
-
             f.write("\n".join(playlist_lines))
 
-        print(
-            f"Playlist Updated Successfully! "
-            f"({len(seen_urls)} entries written)"
-        )
+        print("--------------------------------")
+        print("PLAYLIST UPDATED SUCCESSFULLY")
+        print(f"Total entries: {len(seen_urls)}")
+        print("Output file: playlist.m3u")
+        print("--------------------------------")
 
     except Exception as e:
-
         print(f"ERROR: {type(e).__name__}: {e}")
-
         sys.exit(1)
 
 
