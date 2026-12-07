@@ -3,7 +3,7 @@ name: Update M3U Playlist
 
 on:
   schedule:
-    - cron: '30 11 * * *'
+    - cron: '41 11 * * *'
   workflow_dispatch:
 
 permissions:
