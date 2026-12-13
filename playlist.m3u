@@ -1,140 +1,150 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Middlesbrough vs Preston North End (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_middlesbrough-vs-preston-north-end_Middlesbrough_vs_Preston_North" x-open="browser" group-title="Live Events",[EFL Championship] Middlesbrough vs Preston North End (Main)
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[MLS] St. Louis CITY SC vs Vancouver Whitecaps (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_st-louis-city-sc-vs-vancouver-whitecaps_St_Louis_CITY_SC_vs_Vancouver_" x-open="browser" group-title="Live Events",[MLS] St. Louis CITY SC vs Vancouver Whitecaps (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/middlesbrough-vs-preston-north-end1080p
+https://strmfree.st/embed/soccer/st-louis-city-sc-vs-vancouver-whitecaps1080p
 
-#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Watford vs Queens Park Rangers (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_watford-vs-queens-park-rangers_Watford_vs_Queens_Park_Rangers" x-open="browser" group-title="Live Events",[EFL Championship] Watford vs Queens Park Rangers (Main)
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] AS Roma vs Lazio (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_as-roma-vs-lazio_AS_Roma_vs_Lazio" x-open="browser" group-title="Live Events",[Serie A] AS Roma vs Lazio (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/watford-vs-queens-park-rangers1080p
+https://strmfree.st/embed/soccer/as-roma-vs-lazio1080p
 
-#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] West Bromwich Albion vs Stoke City (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_west-bromwich-albion-vs-stoke-city_West_Bromwich_Albion_vs_Stoke_" x-open="browser" group-title="Live Events",[EFL Championship] West Bromwich Albion vs Stoke City (Main)
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[La Liga] Valencia vs Atlético Madrid (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_valencia-vs-atlético-madrid_Valencia_vs_Atlético_Madrid" x-open="browser" group-title="Live Events",[La Liga] Valencia vs Atlético Madrid (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/west-bromwich-albion-vs-stoke-city1080p
+https://strmfree.st/embed/soccer/valencia-vs-atlético-madrid1080p
 
-#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[La Liga] Alavés vs Levante (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_alavés-vs-levante_Alavés_vs_Levante" x-open="browser" group-title="Live Events",[La Liga] Alavés vs Levante (Main)
+#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] AFC Bournemouth vs Arsenal (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_afc-bournemouth-vs-arsenal_AFC_Bournemouth_vs_Arsenal" x-open="browser" group-title="Live Events",[Premier League] AFC Bournemouth vs Arsenal (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/alavés-vs-levante1080p
+https://strmfree.st/embed/soccer/afc-bournemouth-vs-arsenal1080p
 
-#EXTINF:-1 tvg-chno="5" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Venezia vs Cagliari (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_venezia-vs-cagliari_Venezia_vs_Cagliari" x-open="browser" group-title="Live Events",[Serie A] Venezia vs Cagliari (Main)
+#EXTINF:-1 tvg-chno="5" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Everton vs Brighton & Hove Albion (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_everton-vs-brighton-hove-albion_Everton_vs_Brighton__Hove_Albi" x-open="browser" group-title="Live Events",[Premier League] Everton vs Brighton & Hove Albion (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/venezia-vs-cagliari1080p
+https://strmfree.st/embed/soccer/everton-vs-brighton-hove-albion1080p
 
-#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] FC Augsburg vs Borussia Dortmund (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_fc-augsburg-vs-borussia-dortmund_FC_Augsburg_vs_Borussia_Dortmu" x-open="browser" group-title="Live Events",[Bundesliga] FC Augsburg vs Borussia Dortmund (Main)
+#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Nottingham Forest vs Sunderland (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_nottingham-forest-vs-sunderland_Nottingham_Forest_vs_Sunderlan" x-open="browser" group-title="Live Events",[Premier League] Nottingham Forest vs Sunderland (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/fc-augsburg-vs-borussia-dortmund1080p
+https://strmfree.st/embed/soccer/nottingham-forest-vs-sunderland1080p
 
-#EXTINF:-1 tvg-chno="7" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] RB Leipzig vs FC Cologne (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_rb-leipzig-vs-fc-cologne_RB_Leipzig_vs_FC_Cologne" x-open="browser" group-title="Live Events",[Bundesliga] RB Leipzig vs FC Cologne (Main)
+#EXTINF:-1 tvg-chno="7" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Torino vs Internazionale (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_torino-vs-internazionale_Torino_vs_Internazionale" x-open="browser" group-title="Live Events",[Serie A] Torino vs Internazionale (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/rb-leipzig-vs-fc-cologne1080p
+https://strmfree.st/embed/soccer/torino-vs-internazionale1080p
 
-#EXTINF:-1 tvg-chno="8" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] SV Elversberg vs SC Paderborn 07 (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_sv-elversberg-vs-sc-paderborn-07_SV_Elversberg_vs_SC_Paderborn_" x-open="browser" group-title="Live Events",[Bundesliga] SV Elversberg vs SC Paderborn 07 (Main)
+#EXTINF:-1 tvg-chno="8" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Lille vs Lorient (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_lille-vs-lorient_Lille_vs_Lorient" x-open="browser" group-title="Live Events",[Ligue 1] Lille vs Lorient (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/sv-elversberg-vs-sc-paderborn-071080p
+https://strmfree.st/embed/soccer/lille-vs-lorient1080p
 
-#EXTINF:-1 tvg-chno="9" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] 1. FC Union Berlin vs VfB Stuttgart (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_1-fc-union-berlin-vs-vfb-stuttgart_1_FC_Union_Berlin_vs_VfB_Stutt" x-open="browser" group-title="Live Events",[Bundesliga] 1. FC Union Berlin vs VfB Stuttgart (Main)
+#EXTINF:-1 tvg-chno="9" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Norwich City vs Lincoln City (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_norwich-city-vs-lincoln-city_Norwich_City_vs_Lincoln_City" x-open="browser" group-title="Live Events",[EFL Championship] Norwich City vs Lincoln City (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/1-fc-union-berlin-vs-vfb-stuttgart1080p
+https://strmfree.st/embed/soccer/norwich-city-vs-lincoln-city1080p
 
-#EXTINF:-1 tvg-chno="10" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Brentford vs Fulham (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_brentford-vs-fulham_Brentford_vs_Fulham" x-open="browser" group-title="Live Events",[Premier League] Brentford vs Fulham (Main)
+#EXTINF:-1 tvg-chno="10" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] SC Freiburg vs Mainz (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_sc-freiburg-vs-mainz_SC_Freiburg_vs_Mainz" x-open="browser" group-title="Live Events",[Bundesliga] SC Freiburg vs Mainz (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/brentford-vs-fulham1080p
+https://strmfree.st/embed/soccer/sc-freiburg-vs-mainz1080p
 
-#EXTINF:-1 tvg-chno="11" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Newcastle United vs Ipswich Town (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_newcastle-united-vs-ipswich-town_Newcastle_United_vs_Ipswich_To" x-open="browser" group-title="Live Events",[Premier League] Newcastle United vs Ipswich Town (Main)
+#EXTINF:-1 tvg-chno="11" tvg-id="Soccer.Dummy.us" tvg-name="[La Liga] Athletic Club vs Deportivo (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_athletic-club-vs-deportivo_Athletic_Club_vs_Deportivo" x-open="browser" group-title="Live Events",[La Liga] Athletic Club vs Deportivo (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/newcastle-united-vs-ipswich-town1080p
+https://strmfree.st/embed/soccer/athletic-club-vs-deportivo1080p
 
-#EXTINF:-1 tvg-chno="12" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Liverpool (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_leeds-united-vs-liverpool_Leeds_United_vs_Liverpool" x-open="browser" group-title="Live Events",[Premier League] Leeds United vs Liverpool (Main)
+#EXTINF:-1 tvg-chno="12" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Orlando Magic vs Philadelphia 76ers (Main)" tvg-logo="https://streamfree.top/thumbnails/basketball_orlando-magic-vs-philadelphia-76ers_Orlando_Magic_vs_Philadelphia_" x-open="browser" group-title="Live Events",[NBA] Orlando Magic vs Philadelphia 76ers (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/leeds-united-vs-liverpool1080p
+https://strmfree.st/embed/basketball/orlando-magic-vs-philadelphia-76ers1080p
 
-#EXTINF:-1 tvg-chno="13" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Derby County vs Blackburn Rovers (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_derby-county-vs-blackburn-rovers_Derby_County_vs_Blackburn_Rove" x-open="browser" group-title="Live Events",[EFL Championship] Derby County vs Blackburn Rovers (Main)
+#EXTINF:-1 tvg-chno="13" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Golden State Warriors vs Cleveland Cavaliers (Main)" tvg-logo="https://streamfree.top/thumbnails/basketball_golden-state-warriors-vs-cleveland-cavaliers_Golden_State_Warriors_vs_Cleve" x-open="browser" group-title="Live Events",[NBA] Golden State Warriors vs Cleveland Cavaliers (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/derby-county-vs-blackburn-rovers1080p
+https://strmfree.st/embed/basketball/golden-state-warriors-vs-cleveland-cavaliers1080p
 
-#EXTINF:-1 tvg-chno="14" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Southampton vs Cardiff City (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_southampton-vs-cardiff-city_Southampton_vs_Cardiff_City" x-open="browser" group-title="Live Events",[EFL Championship] Southampton vs Cardiff City (Main)
+#EXTINF:-1 tvg-chno="14" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Kansas Jayhawks vs UConn Huskies (Main)" tvg-logo="https://streamfree.top/thumbnails/basketball_kansas-jayhawks-vs-uconn-huskies_Kansas_Jayhawks_vs_UConn_Huski" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Kansas Jayhawks vs UConn Huskies (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/southampton-vs-cardiff-city1080p
+https://strmfree.st/embed/basketball/kansas-jayhawks-vs-uconn-huskies1080p
 
-#EXTINF:-1 tvg-chno="15" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Swansea City vs Charlton Athletic (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_swansea-city-vs-charlton-athletic_Swansea_City_vs_Charlton_Athle" x-open="browser" group-title="Live Events",[EFL Championship] Swansea City vs Charlton Athletic (Main)
+#EXTINF:-1 tvg-chno="15" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] New York Knicks vs Miami Heat (Main)" tvg-logo="https://streamfree.top/thumbnails/basketball_new-york-knicks-vs-miami-heat_New_York_Knicks_vs_Miami_Heat" x-open="browser" group-title="Live Events",[NBA] New York Knicks vs Miami Heat (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/swansea-city-vs-charlton-athletic1080p
+https://strmfree.st/embed/basketball/new-york-knicks-vs-miami-heat1080p
 
-#EXTINF:-1 tvg-chno="16" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Birmingham City vs Portsmouth (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_birmingham-city-vs-portsmouth_Birmingham_City_vs_Portsmouth" x-open="browser" group-title="Live Events",[EFL Championship] Birmingham City vs Portsmouth (Main)
+#EXTINF:-1 tvg-chno="16" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Minnesota Timberwolves vs Phoenix Suns (Main)" tvg-logo="https://streamfree.top/thumbnails/basketball_minnesota-timberwolves-vs-phoenix-suns_Minnesota_Timberwolves_vs_Phoe" x-open="browser" group-title="Live Events",[NBA] Minnesota Timberwolves vs Phoenix Suns (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/birmingham-city-vs-portsmouth1080p
+https://strmfree.st/embed/basketball/minnesota-timberwolves-vs-phoenix-suns1080p
 
-#EXTINF:-1 tvg-chno="17" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Burnley vs Sheffield United (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_burnley-vs-sheffield-united_Burnley_vs_Sheffield_United" x-open="browser" group-title="Live Events",[EFL Championship] Burnley vs Sheffield United (Main)
+#EXTINF:-1 tvg-chno="17" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Denver Nuggets vs Utah Jazz (Main)" tvg-logo="https://streamfree.top/thumbnails/basketball_denver-nuggets-vs-utah-jazz_Denver_Nuggets_vs_Utah_Jazz" x-open="browser" group-title="Live Events",[NBA] Denver Nuggets vs Utah Jazz (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/burnley-vs-sheffield-united1080p
+https://strmfree.st/embed/basketball/denver-nuggets-vs-utah-jazz1080p
 
-#EXTINF:-1 tvg-chno="18" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Bristol City vs West Ham United (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_bristol-city-vs-west-ham-united_Bristol_City_vs_West_Ham_Unite" x-open="browser" group-title="Live Events",[EFL Championship] Bristol City vs West Ham United (Main)
+#EXTINF:-1 tvg-chno="18" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Atlanta Hawks vs Portland Trail Blazers (Main)" tvg-logo="https://streamfree.top/thumbnails/basketball_atlanta-hawks-vs-portland-trail-blazers_Atlanta_Hawks_vs_Portland_Trai" x-open="browser" group-title="Live Events",[NBA] Atlanta Hawks vs Portland Trail Blazers (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/bristol-city-vs-west-ham-united1080p
+https://strmfree.st/embed/basketball/atlanta-hawks-vs-portland-trail-blazers1080p
 
-#EXTINF:-1 tvg-chno="19" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Millwall vs Wolverhampton Wanderers (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_millwall-vs-wolverhampton-wanderers_Millwall_vs_Wolverhampton_Wand" x-open="browser" group-title="Live Events",[EFL Championship] Millwall vs Wolverhampton Wanderers (Main)
+#EXTINF:-1 tvg-chno="19" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Winthrop Eagles vs Utah State Aggies (Main)" tvg-logo="https://streamfree.top/thumbnails/basketball_winthrop-eagles-vs-utah-state-aggies_Winthrop_Eagles_vs_Utah_State_" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Winthrop Eagles vs Utah State Aggies (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/millwall-vs-wolverhampton-wanderers1080p
+https://strmfree.st/embed/basketball/winthrop-eagles-vs-utah-state-aggies1080p
 
-#EXTINF:-1 tvg-chno="20" tvg-id="Soccer.Dummy.us" tvg-name="[La Liga] Rayo Vallecano vs Villarreal (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_rayo-vallecano-vs-villarreal_Rayo_Vallecano_vs_Villarreal" x-open="browser" group-title="Live Events",[La Liga] Rayo Vallecano vs Villarreal (Main)
+#EXTINF:-1 tvg-chno="20" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Vegas Golden Knights vs Toronto Maple Leafs (Main)" tvg-logo="https://streamfree.top/thumbnails/hockey_vegas-golden-knights-vs-toronto-maple-leafs_Vegas_Golden_Knights_vs_Toront" x-open="browser" group-title="Live Events",[NHL] Vegas Golden Knights vs Toronto Maple Leafs (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/rayo-vallecano-vs-villarreal1080p
+https://strmfree.st/embed/hockey/vegas-golden-knights-vs-toronto-maple-leafs1080p
 
-#EXTINF:-1 tvg-chno="21" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Paris FC vs Paris Saint-Germain (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_paris-fc-vs-paris-saint-germain_Paris_FC_vs_Paris_Saint-Germai" x-open="browser" group-title="Live Events",[Ligue 1] Paris FC vs Paris Saint-Germain (Main)
+#EXTINF:-1 tvg-chno="21" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] St. Louis Blues vs Dallas Stars (Main)" tvg-logo="https://streamfree.top/thumbnails/hockey_st-louis-blues-vs-dallas-stars_St_Louis_Blues_vs_Dallas_Stars" x-open="browser" group-title="Live Events",[NHL] St. Louis Blues vs Dallas Stars (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/soccer/paris-fc-vs-paris-saint-germain1080p
+https://strmfree.st/embed/hockey/st-louis-blues-vs-dallas-stars1080p
 
-#EXTINF:-1 tvg-chno="22" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Los Angeles Kings vs San Jose Sharks (Main)" tvg-logo="https://streamfree.top/thumbnails/hockey_los-angeles-kings-vs-san-jose-sharks_Los_Angeles_Kings_vs_San_Jose_" x-open="browser" group-title="Live Events",[NHL] Los Angeles Kings vs San Jose Sharks (Main)
+#EXTINF:-1 tvg-chno="22" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Washington Capitals vs Colorado Avalanche (Main)" tvg-logo="https://streamfree.top/thumbnails/hockey_washington-capitals-vs-colorado-avalanche_Washington_Capitals_vs_Colorad" x-open="browser" group-title="Live Events",[NHL] Washington Capitals vs Colorado Avalanche (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/hockey/los-angeles-kings-vs-san-jose-sharks1080p
+https://strmfree.st/embed/hockey/washington-capitals-vs-colorado-avalanche1080p
 
-#EXTINF:-1 tvg-chno="23" tvg-id="Live.Event.us" tvg-name="[Boxing] Tyson Fury vs Anthony Joshua (Main)" tvg-logo="https://streamfree.top/thumbnails/combat_d04dd0f5-b0c7-4aca-914a-e863c963321f_Tyson_Fury_vs_Anthony_Joshua" x-open="browser" group-title="Live Events",[Boxing] Tyson Fury vs Anthony Joshua (Main)
+#EXTINF:-1 tvg-chno="23" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Vancouver Canucks vs Los Angeles Kings (Main)" tvg-logo="https://streamfree.top/thumbnails/hockey_vancouver-canucks-vs-los-angeles-kings_Vancouver_Canucks_vs_Los_Angel" x-open="browser" group-title="Live Events",[NHL] Vancouver Canucks vs Los Angeles Kings (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/combat/furyvsjoshua1080p
+https://strmfree.st/embed/hockey/vancouver-canucks-vs-los-angeles-kings1080p
 
-#EXTINF:-1 tvg-chno="24" tvg-id="NFL.Dummy.us" tvg-name="[NFL] RedZone (Main)" tvg-logo="https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" x-open="browser" group-title="Live Events",[NFL] RedZone (Main)
+#EXTINF:-1 tvg-chno="24" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Nashville Predators vs Seattle Kraken (Main)" tvg-logo="https://streamfree.top/thumbnails/hockey_nashville-predators-vs-seattle-kraken_Nashville_Predators_vs_Seattle" x-open="browser" group-title="Live Events",[NHL] Nashville Predators vs Seattle Kraken (Main)
+#EXTVLCOPT:http-referrer=https://streamfree.top/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/hockey/nashville-predators-vs-seattle-kraken1080p
+
+#EXTINF:-1 tvg-chno="25" tvg-id="Live.Event.us" tvg-name="[UFC] UFC 335: Oliveira vs. Lopes (Main)" tvg-logo="https://streamfree.top/thumbnails/combat_ufc-335-oliveira-vs-lopes_UFC_335_Oliveira_vs_Lopes" x-open="browser" group-title="Live Events",[UFC] UFC 335: Oliveira vs. Lopes (Main)
+#EXTVLCOPT:http-referrer=https://streamfree.top/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/combat/ufc-335-oliveira-vs-lopes1080p
+
+#EXTINF:-1 tvg-chno="26" tvg-id="NFL.Dummy.us" tvg-name="[NFL] RedZone (Main)" tvg-logo="https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" x-open="browser" group-title="Live Events",[NFL] RedZone (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/football/redzone1080p
 
-#EXTINF:-1 tvg-chno="25" tvg-id="Live.Event.us" tvg-name="[F1] Sky Sports F1 (Main)" tvg-logo="https://streamfree.top/thumbnails/racing_2e10eb11-1329-49b1-b671-c9f1c9a6785a_Sky_Sports_F1" x-open="browser" group-title="Live Events",[F1] Sky Sports F1 (Main)
+#EXTINF:-1 tvg-chno="27" tvg-id="Live.Event.us" tvg-name="[F1] Sky Sports F1 (Main)" tvg-logo="https://streamfree.top/thumbnails/racing_2e10eb11-1329-49b1-b671-c9f1c9a6785a_Sky_Sports_F1" x-open="browser" group-title="Live Events",[F1] Sky Sports F1 (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/racing/skyf11080p
 
-#EXTINF:-1 tvg-chno="26" tvg-id="Live.Event.us" tvg-name="[SKY] Sky Sports Tennis (Main)" tvg-logo="https://streamfree.top/thumbnails/tennis_4a2030e3-f635-4c34-883b-9039d0d7a9d1_Sky_Sports_Tennis" x-open="browser" group-title="Live Events",[SKY] Sky Sports Tennis (Main)
+#EXTINF:-1 tvg-chno="28" tvg-id="Live.Event.us" tvg-name="[SKY] Sky Sports Tennis (Main)" tvg-logo="https://streamfree.top/thumbnails/tennis_4a2030e3-f635-4c34-883b-9039d0d7a9d1_Sky_Sports_Tennis" x-open="browser" group-title="Live Events",[SKY] Sky Sports Tennis (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/tennis/skysportstennis1080p
 
-#EXTINF:-1 tvg-chno="27" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Main)" tvg-logo="https://streamfree.top/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Main)
+#EXTINF:-1 tvg-chno="29" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Main)" tvg-logo="https://streamfree.top/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/cricket/willow1080p
 
-#EXTINF:-1 tvg-chno="28" tvg-id="Live.Event.us" tvg-name="[SKY] Sky Sports Cricket (Main)" tvg-logo="https://streamfree.top/thumbnails/cricket_227a620a-2548-499c-859d-d552d8c1efcf_Sky_Sports_Cricket" x-open="browser" group-title="Live Events",[SKY] Sky Sports Cricket (Main)
+#EXTINF:-1 tvg-chno="30" tvg-id="Live.Event.us" tvg-name="[SKY] Sky Sports Cricket (Main)" tvg-logo="https://streamfree.top/thumbnails/cricket_227a620a-2548-499c-859d-d552d8c1efcf_Sky_Sports_Cricket" x-open="browser" group-title="Live Events",[SKY] Sky Sports Cricket (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/cricket/skysportscricket1080p
