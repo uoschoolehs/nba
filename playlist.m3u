@@ -1,55 +1,60 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] LA Clippers vs San Antonio Spurs (Main)" tvg-logo="https://streamfree.top/thumbnails/basketball_la-clippers-vs-san-antonio-spurs_LA_Clippers_vs_San_Antonio_Spu" x-open="browser" group-title="Live Events",[NBA] LA Clippers vs San Antonio Spurs (Main)
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Copa del Rey] Málaga vs CE Europa (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_málaga-vs-ce-europa_Málaga_vs_CE_Europa" x-open="browser" group-title="Live Events",[Copa del Rey] Málaga vs CE Europa (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/basketball/la-clippers-vs-san-antonio-spurs1080p
+https://strmfree.st/embed/soccer/málaga-vs-ce-europa1080p
 
-#EXTINF:-1 tvg-chno="2" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] UCLA Bruins vs Washington Huskies (Main)" tvg-logo="https://streamfree.top/thumbnails/basketball_ucla-bruins-vs-washington-huskies_UCLA_Bruins_vs_Washington_Husk" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] UCLA Bruins vs Washington Huskies (Main)
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Copa del Rey] Real Betis vs Zamora CF (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_real-betis-vs-zamora-cf_Real_Betis_vs_Zamora_CF" x-open="browser" group-title="Live Events",[Copa del Rey] Real Betis vs Zamora CF (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/basketball/ucla-bruins-vs-washington-huskies1080p
+https://strmfree.st/embed/soccer/real-betis-vs-zamora-cf1080p
 
-#EXTINF:-1 tvg-chno="3" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] New Orleans Pelicans vs Sacramento Kings (Main)" tvg-logo="https://streamfree.top/thumbnails/basketball_new-orleans-pelicans-vs-sacramento-kings_New_Orleans_Pelicans_vs_Sacram" x-open="browser" group-title="Live Events",[NBA] New Orleans Pelicans vs Sacramento Kings (Main)
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Carabao Cup] Bradford City vs Manchester City (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_bradford-city-vs-manchester-city_Bradford_City_vs_Manchester_Ci" x-open="browser" group-title="Live Events",[Carabao Cup] Bradford City vs Manchester City (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/basketball/new-orleans-pelicans-vs-sacramento-kings1080p
+https://strmfree.st/embed/soccer/bradford-city-vs-manchester-city1080p
 
-#EXTINF:-1 tvg-chno="4" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Anaheim Ducks vs Toronto Maple Leafs (Main)" tvg-logo="https://streamfree.top/thumbnails/hockey_anaheim-ducks-vs-toronto-maple-leafs_Anaheim_Ducks_vs_Toronto_Maple" x-open="browser" group-title="Live Events",[NHL] Anaheim Ducks vs Toronto Maple Leafs (Main)
+#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[Coppa Italia] Palermo vs Bologna (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_palermo-vs-bologna_Palermo_vs_Bologna" x-open="browser" group-title="Live Events",[Coppa Italia] Palermo vs Bologna (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/hockey/anaheim-ducks-vs-toronto-maple-leafs1080p
+https://strmfree.st/embed/soccer/palermo-vs-bologna1080p
 
-#EXTINF:-1 tvg-chno="5" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Tampa Bay Lightning vs St. Louis Blues (Main)" tvg-logo="https://streamfree.top/thumbnails/hockey_tampa-bay-lightning-vs-st-louis-blues_Tampa_Bay_Lightning_vs_St_Loui" x-open="browser" group-title="Live Events",[NHL] Tampa Bay Lightning vs St. Louis Blues (Main)
+#EXTINF:-1 tvg-chno="5" tvg-id="Soccer.Dummy.us" tvg-name="[Copa del Rey] Villarreal vs Antequera CF (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_villarreal-vs-antequera-cf_Villarreal_vs_Antequera_CF" x-open="browser" group-title="Live Events",[Copa del Rey] Villarreal vs Antequera CF (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/hockey/tampa-bay-lightning-vs-st-louis-blues1080p
+https://strmfree.st/embed/soccer/villarreal-vs-antequera-cf1080p
 
-#EXTINF:-1 tvg-chno="6" tvg-id="NFL.Dummy.us" tvg-name="[NFL] RedZone (Main)" tvg-logo="https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" x-open="browser" group-title="Live Events",[NFL] RedZone (Main)
+#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="[Copa del Rey] Sevilla vs FC Cartagena (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_sevilla-vs-fc-cartagena_Sevilla_vs_FC_Cartagena" x-open="browser" group-title="Live Events",[Copa del Rey] Sevilla vs FC Cartagena (Main)
+#EXTVLCOPT:http-referrer=https://streamfree.top/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/soccer/sevilla-vs-fc-cartagena1080p
+
+#EXTINF:-1 tvg-chno="7" tvg-id="Soccer.Dummy.us" tvg-name="[Copa del Rey] Barcelona vs Real Zaragoza (Main)" tvg-logo="https://streamfree.top/thumbnails/soccer_barcelona-vs-real-zaragoza_Barcelona_vs_Real_Zaragoza" x-open="browser" group-title="Live Events",[Copa del Rey] Barcelona vs Real Zaragoza (Main)
+#EXTVLCOPT:http-referrer=https://streamfree.top/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/soccer/barcelona-vs-real-zaragoza1080p
+
+#EXTINF:-1 tvg-chno="8" tvg-id="NFL.Dummy.us" tvg-name="[NFL] RedZone (Main)" tvg-logo="https://streamfree.top/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" x-open="browser" group-title="Live Events",[NFL] RedZone (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/football/redzone1080p
 
-#EXTINF:-1 tvg-chno="7" tvg-id="NFL.Dummy.us" tvg-name="[NFL] Buffalo Bills vs Green Bay Packers (Main)" tvg-logo="https://streamfree.top/thumbnails/football_buffalo-bills-vs-green-bay-packers_Buffalo_Bills_vs_Green_Bay_Pac" x-open="browser" group-title="Live Events",[NFL] Buffalo Bills vs Green Bay Packers (Main)
-#EXTVLCOPT:http-referrer=https://streamfree.top/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/football/buffalo-bills-vs-green-bay-packers1080p
-
-#EXTINF:-1 tvg-chno="8" tvg-id="Live.Event.us" tvg-name="[F1] Sky Sports F1 (Main)" tvg-logo="https://streamfree.top/thumbnails/racing_2e10eb11-1329-49b1-b671-c9f1c9a6785a_Sky_Sports_F1" x-open="browser" group-title="Live Events",[F1] Sky Sports F1 (Main)
+#EXTINF:-1 tvg-chno="9" tvg-id="Live.Event.us" tvg-name="[F1] Sky Sports F1 (Main)" tvg-logo="https://streamfree.top/thumbnails/racing_2e10eb11-1329-49b1-b671-c9f1c9a6785a_Sky_Sports_F1" x-open="browser" group-title="Live Events",[F1] Sky Sports F1 (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/racing/skyf11080p
 
-#EXTINF:-1 tvg-chno="9" tvg-id="Live.Event.us" tvg-name="[SKY] Sky Sports Tennis (Main)" tvg-logo="https://streamfree.top/thumbnails/tennis_4a2030e3-f635-4c34-883b-9039d0d7a9d1_Sky_Sports_Tennis" x-open="browser" group-title="Live Events",[SKY] Sky Sports Tennis (Main)
+#EXTINF:-1 tvg-chno="10" tvg-id="Live.Event.us" tvg-name="[SKY] Sky Sports Tennis (Main)" tvg-logo="https://streamfree.top/thumbnails/tennis_4a2030e3-f635-4c34-883b-9039d0d7a9d1_Sky_Sports_Tennis" x-open="browser" group-title="Live Events",[SKY] Sky Sports Tennis (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/tennis/skysportstennis1080p
 
-#EXTINF:-1 tvg-chno="10" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Main)" tvg-logo="https://streamfree.top/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Main)
+#EXTINF:-1 tvg-chno="11" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Main)" tvg-logo="https://streamfree.top/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/cricket/willow1080p
 
-#EXTINF:-1 tvg-chno="11" tvg-id="Live.Event.us" tvg-name="[SKY] Sky Sports Cricket (Main)" tvg-logo="https://streamfree.top/thumbnails/cricket_227a620a-2548-499c-859d-d552d8c1efcf_Sky_Sports_Cricket" x-open="browser" group-title="Live Events",[SKY] Sky Sports Cricket (Main)
+#EXTINF:-1 tvg-chno="12" tvg-id="Live.Event.us" tvg-name="[SKY] Sky Sports Cricket (Main)" tvg-logo="https://streamfree.top/thumbnails/cricket_227a620a-2548-499c-859d-d552d8c1efcf_Sky_Sports_Cricket" x-open="browser" group-title="Live Events",[SKY] Sky Sports Cricket (Main)
 #EXTVLCOPT:http-referrer=https://streamfree.top/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/cricket/skysportscricket1080p
