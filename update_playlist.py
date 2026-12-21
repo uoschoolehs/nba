@@ -203,7 +203,7 @@ def get_clean_playlist():
 
         # Save playlist
         with open(
-            "playlist.m3u",
+            "streamfree.m3u",
             "w",
             encoding="utf-8",
             newline="\n"
@@ -214,7 +214,7 @@ def get_clean_playlist():
         print("PLAYLIST UPDATED SUCCESSFULLY")
         print(f"Total entries: {len(seen_urls)}")
         print("Browser mode: Enabled for all entries")
-        print("Output file: playlist.m3u")
+        print("Output file: streamfree.m3u")
         print("--------------------------------")
 
     except Exception as e:
