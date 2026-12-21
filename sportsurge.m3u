@@ -1,19 +1,53 @@
 #EXTM3U
-# Last updated: 2026-12-20 22:54:37 Eastern Standard Time
+# Last updated: 2026-12-21 12:25:01 Eastern Standard Time
 # Browser-page directory: entries open event webpages, not direct media streams.
-#EXTINF:-1 group-title="NFL",NFL Redzone
-https://isportsurge.ws/event/nfl/nfl-redzone-live-streaming-links
-#EXTINF:-1 group-title="NFL",Minnesota Vikings vs Detroit Lions
-https://isportsurge.ws/watch/nfl/minnesota-vikings-detroit-lions/449497792
-#EXTINF:-1 group-title="NBA",Los Angeles Clippers vs Indiana Pacers
-https://isportsurge.ws/watch/nba/los-angeles-clippers-indiana-pacers/494374688
-#EXTINF:-1 group-title="NCAA Women",USC Trojans vs Duke Blue Devils
-https://isportsurge.ws/watch/ncaa-women/usc-trojans-duke-blue-devils/494536748
-#EXTINF:-1 group-title="NCAA Men",Loyola Chicago Ramblers vs Nevada Wolf Pack
-https://isportsurge.ws/watch/ncaa/loyola-chicago-ramblers-nevada-wolf-pack/494500248
-#EXTINF:-1 group-title="Other",Bahamondes vs Covington
-https://isportsurge.ws/event/other/bahamondes-vs-covington-live-streaming-links
-#EXTINF:-1 group-title="Boxing",Miller vs Yoka
-https://isportsurge.ws/event/boxing/miller-vs-yoka-live-streaming-links
 #EXTINF:-1 group-title="NCAAF",Middle Tennessee Blue Raiders vs Appalachian State Mountaineers
 https://isportsurge.ws/watch/cfb/appalachian-state-mountaineers-middle-tennessee-blue-raiders/497817076
+#EXTINF:-1 group-title="NHL",Toronto Maple Leafs vs Washington Capitals
+https://isportsurge.ws/watch/nhl/toronto-maple-leafs-washington-capitals/444886236
+#EXTINF:-1 group-title="NCAAF",Texas State Bobcats vs Western Michigan Broncos
+https://isportsurge.ws/watch/cfb/texas-state-bobcats-western-michigan-broncos/497817368
+#EXTINF:-1 group-title="NCAA Men",San Francisco Dons vs Tulsa Golden Hurricane
+https://isportsurge.ws/watch/ncaa/tulsa-golden-hurricane-san-francisco-dons/494581716
+#EXTINF:-1 group-title="NCAA Men",Michigan Wolverines vs Detroit Titans
+https://isportsurge.ws/watch/ncaa/detroit-titans-michigan-wolverines/494581424
+#EXTINF:-1 group-title="NCAA Women",North Carolina Tar Heels vs Norfolk State Spartans
+https://isportsurge.ws/watch/ncaa-women/norfolk-state-spartans-north-carolina-tar-heels/494607120
+#EXTINF:-1 group-title="NCAA Men",Purdue Boilermakers vs California Baptist Lancers
+https://isportsurge.ws/watch/ncaa/california-baptist-lancers-purdue-boilermakers/494583176
+#EXTINF:-1 group-title="NCAA Men",Utah State Aggies vs George Washington Revolutionaries
+https://isportsurge.ws/watch/ncaa/george-washington-revolutionaries-utah-state-aggies/494583760
+#EXTINF:-1 group-title="NHL",Florida Panthers vs St. Louis Blues
+https://isportsurge.ws/watch/nhl/st-louis-blues-florida-panthers/444886528
+#EXTINF:-1 group-title="NBA",Orlando Magic vs Sacramento Kings
+https://isportsurge.ws/watch/nba/orlando-magic-sacramento-kings/494537624
+#EXTINF:-1 group-title="NBA",Cleveland Cavaliers vs New York Knicks
+https://isportsurge.ws/watch/nba/cleveland-cavaliers-new-york-knicks/494537332
+#EXTINF:-1 group-title="NBA",Charlotte Hornets vs Philadelphia 76ers
+https://isportsurge.ws/watch/nba/charlotte-hornets-philadelphia-76ers/494537040
+#EXTINF:-1 group-title="NHL",Philadelphia Flyers vs Columbus Blue Jackets
+https://isportsurge.ws/watch/nhl/philadelphia-flyers-columbus-blue-jackets/444886820
+#EXTINF:-1 group-title="NCAA Men",Florida Gators vs Florida A&M Rattlers
+https://isportsurge.ws/watch/ncaa/florida-a-and-m-rattlers-florida-gators/494584344
+#EXTINF:-1 group-title="NBA",Miami Heat vs Chicago Bulls
+https://isportsurge.ws/watch/nba/miami-heat-chicago-bulls/494538208
+#EXTINF:-1 group-title="NBA",Brooklyn Nets vs Portland Trail Blazers
+https://isportsurge.ws/watch/nba/brooklyn-nets-portland-trail-blazers/494537916
+#EXTINF:-1 group-title="NBA",San Antonio Spurs vs Milwaukee Bucks
+https://isportsurge.ws/watch/nba/san-antonio-spurs-milwaukee-bucks/494539084
+#EXTINF:-1 group-title="NBA",New Orleans Pelicans vs Memphis Grizzlies
+https://isportsurge.ws/watch/nba/new-orleans-pelicans-memphis-grizzlies/494538792
+#EXTINF:-1 group-title="NBA",Minnesota Timberwolves vs Phoenix Suns
+https://isportsurge.ws/watch/nba/minnesota-timberwolves-phoenix-suns/494538500
+#EXTINF:-1 group-title="NFL",Kansas City Chiefs vs New England Patriots
+https://isportsurge.ws/watch/nfl/new-england-patriots-kansas-city-chiefs/449498084
+#EXTINF:-1 group-title="NCAA Men",Arizona Wildcats vs Northern Illinois Huskies
+https://isportsurge.ws/watch/ncaa/northern-illinois-huskies-arizona-wildcats/494591352
+#EXTINF:-1 group-title="NHL",Vancouver Canucks vs Utah Mammoth
+https://isportsurge.ws/watch/nhl/utah-mammoth-vancouver-canucks/444887112
+#EXTINF:-1 group-title="NHL",Vegas Golden Knights vs Carolina Hurricanes
+https://isportsurge.ws/watch/nhl/vegas-golden-knights-carolina-hurricanes/444887404
+#EXTINF:-1 group-title="NBA",Los Angeles Lakers vs Indiana Pacers
+https://isportsurge.ws/watch/nba/los-angeles-lakers-indiana-pacers/494539376
+#EXTINF:-1 group-title="NBA",Los Angeles Clippers vs Denver Nuggets
+https://isportsurge.ws/watch/nba/los-angeles-clippers-denver-nuggets/494539668
