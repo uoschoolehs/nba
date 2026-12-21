@@ -1,7 +1,41 @@
-
 import json
+import re
 import sys
+import time
 import requests
+
+
+SITE = "https://streamfree.top"
+
+
+def page_sources(session, category, stream_key, headers):
+    """Direct and Back up sources from the stream's watch page.
+
+    The API only lists StreamFree's own feeds. The Back up sources (third-party
+    embeds such as "NBC HD") are written into the watch page server-side as
+    `const BACKUP_SOURCES = [...]`, next to `const INITIAL_SOURCES = [...]`.
+    Returns (direct, backups); both empty if the page can't be read.
+    """
+    url = f"{SITE}/player/{category}/{stream_key}"
+    try:
+        r = session.get(url, headers=headers, timeout=10)
+        r.raise_for_status()
+        html = r.text
+    except Exception as e:
+        print(f"  (no watch page for {stream_key}: {type(e).__name__})")
+        return [], []
+
+    def read_list(name):
+        m = re.search(r"const " + name + r"\s*=\s*(\[.*?\]);", html)
+        if not m:
+            return []
+        try:
+            value = json.loads(m.group(1))
+        except ValueError:
+            return []
+        return [x for x in value if isinstance(x, dict) and isinstance(x.get("url"), str) and x["url"].strip()]
+
+    return read_list("INITIAL_SOURCES"), read_list("BACKUP_SOURCES")
 
 
 def get_clean_playlist():
@@ -76,6 +110,10 @@ def get_clean_playlist():
 
         print(f"Retrieved {len(streams)} stream records.")
 
+        # One session, and one watch-page request per stream with a short pause:
+        # the site asks for its server to be treated gently.
+        session = requests.Session()
+
         for stream in streams:
 
             if not isinstance(stream, dict):
@@ -149,6 +187,25 @@ def get_clean_playlist():
                         (quality, extra_url.strip())
                     )
 
+            # Watch page: more Direct sources, and the Back up ones the API never lists.
+            # Back ups go last, as on the site, where they're never picked automatically.
+            stream_key = stream.get("stream_key")
+            if isinstance(stream_key, str) and stream_key and category:
+                direct, backups = page_sources(session, category, stream_key, headers)
+                time.sleep(0.3)
+                have = {u for _, u in sources}
+                for idx, d in enumerate(direct, start=1):
+                    u = d["url"].strip()
+                    if u not in have and d.get("live") is not False:
+                        sources.append((f"Direct {idx} {clean_text(d.get('quality'))}".strip(), u))
+                        have.add(u)
+                for b in backups:
+                    u = b["url"].strip()
+                    if u not in have:
+                        name = " ".join(x for x in (clean_text(b.get("name")), clean_text(b.get("quality"))) if x)
+                        sources.append((f"Back up: {name or 'source'}", u))
+                        have.add(u)
+
             # Generate M3U entries
             for label, url in sources:
 
@@ -212,7 +269,8 @@ def get_clean_playlist():
 
         print("--------------------------------")
         print("PLAYLIST UPDATED SUCCESSFULLY")
-        print(f"Total entries: {len(seen_urls)}")
+        print(f"Total entries: {len(seen_urls)} "
+              f"({sum('(Back up' in l for l in playlist_lines if l.startswith('#EXTINF'))} back up)")
         print("Browser mode: Enabled for all entries")
         print("Output file: streamfree.m3u")
         print("--------------------------------")
