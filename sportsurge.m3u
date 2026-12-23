@@ -1,7 +1,69 @@
 #EXTM3U
-# Last updated: 2026-12-23 02:42:16 Eastern Standard Time
+# Last updated: 2026-12-23 12:46:14 Eastern Standard Time
 # Browser-page directory: entries open event webpages, not direct media streams.
+#EXTINF:-1 group-title="NCAA Women",Villanova Wildcats vs Connecticut Huskies
+https://isportsurge.ws/watch/ncaa-women/villanova-wildcats-connecticut-huskies/494744068
+#EXTINF:-1 group-title="NCAA Women",Loyola Chicago Ramblers vs Colorado State Rams
+https://isportsurge.ws/watch/ncaa-women/loyola-chicago-ramblers-colorado-state-rams/494743484
+#EXTINF:-1 group-title="NCAA Women",Seton Hall Pirates vs Xavier Musketeers
+https://isportsurge.ws/watch/ncaa-women/xavier-musketeers-seton-hall-pirates/494743192
+#EXTINF:-1 group-title="NCAA Women",High Point Panthers vs Norfolk State Spartans
+https://isportsurge.ws/watch/ncaa-women/norfolk-state-spartans-high-point-panthers/494742900
+#EXTINF:-1 group-title="NCAA Women",Georgetown Hoyas vs Providence Friars
+https://isportsurge.ws/watch/ncaa-women/georgetown-hoyas-providence-friars/494742608
 #EXTINF:-1 group-title="NCAAF",Jacksonville State Gamecocks vs Louisiana Ragin Cajuns
 https://isportsurge.ws/watch/cfb/jacksonville-state-gamecocks-louisiana-ragin-cajuns/500036276
+#EXTINF:-1 group-title="NCAA Men",Robert Morris Colonials vs Ohio Bobcats
+https://isportsurge.ws/watch/ncaa/ohio-bobcats-robert-morris-colonials/494740272
+#EXTINF:-1 group-title="NCAA Men",Connecticut Huskies vs Georgetown Hoyas
+https://isportsurge.ws/watch/ncaa/georgetown-hoyas-connecticut-huskies/494740564
 #EXTINF:-1 group-title="NCAA Men",New Mexico Lobos vs Boise State Broncos
 https://isportsurge.ws/watch/ncaa/boise-state-broncos-new-mexico-lobos/494740856
+#EXTINF:-1 group-title="NCAAF",Air Force Falcons vs UTSA Roadrunners
+https://isportsurge.ws/watch/cfb/utsa-roadrunners-air-force-falcons/500036568
+#EXTINF:-1 group-title="NCAA Men",Oregon State Beavers vs Santa Clara Broncos
+https://isportsurge.ws/watch/ncaa/oregon-state-beavers-santa-clara-broncos/494741440
+#EXTINF:-1 group-title="NCAA Men",Butler Bulldogs vs Marquette Golden Eagles
+https://isportsurge.ws/watch/ncaa/marquette-golden-eagles-butler-bulldogs/494741148
+#EXTINF:-1 group-title="NCAA Men",Marshall Thundering Herd vs West Virginia Tech
+https://isportsurge.ws/watch/ncaa/west-virginia-tech-marshall-thundering-herd/494739688
+#EXTINF:-1 group-title="NCAA Men",Dayton Flyers vs Southeastern Louisiana Lions
+https://isportsurge.ws/watch/ncaa/southeastern-louisiana-lions-dayton-flyers/494741732
+#EXTINF:-1 group-title="NBA",Atlanta Hawks vs Detroit Pistons
+https://isportsurge.ws/watch/nba/detroit-pistons-atlanta-hawks/494688880
+#EXTINF:-1 group-title="NBA",Orlando Magic vs Charlotte Hornets
+https://isportsurge.ws/watch/nba/orlando-magic-charlotte-hornets/494689172
+#EXTINF:-1 group-title="NBA",Washington Wizards vs Cleveland Cavaliers
+https://isportsurge.ws/watch/nba/cleveland-cavaliers-washington-wizards/494689464
+#EXTINF:-1 group-title="NBA",Philadelphia 76ers vs Houston Rockets
+https://isportsurge.ws/watch/nba/philadelphia-76ers-houston-rockets/494690924
+#EXTINF:-1 group-title="NBA",Boston Celtics vs Portland Trail Blazers
+https://isportsurge.ws/watch/nba/boston-celtics-portland-trail-blazers/494689756
+#EXTINF:-1 group-title="NBA",Brooklyn Nets vs San Antonio Spurs
+https://isportsurge.ws/watch/nba/brooklyn-nets-san-antonio-spurs/494690048
+#EXTINF:-1 group-title="NBA",Miami Heat vs Chicago Bulls
+https://isportsurge.ws/watch/nba/miami-heat-chicago-bulls/494690340
+#EXTINF:-1 group-title="NBA",New York Knicks vs Utah Jazz
+https://isportsurge.ws/watch/nba/utah-jazz-new-york-knicks/494690632
+#EXTINF:-1 group-title="NCAAF",Oregon State Beavers vs Stanford Cardinal
+https://isportsurge.ws/watch/cfb/stanford-cardinal-oregon-state-beavers/500036860
+#EXTINF:-1 group-title="NBA",New Orleans Pelicans vs Oklahoma City Thunder
+https://isportsurge.ws/watch/nba/new-orleans-pelicans-oklahoma-city-thunder/494691800
+#EXTINF:-1 group-title="NBA",Milwaukee Bucks vs Minnesota Timberwolves
+https://isportsurge.ws/watch/nba/minnesota-timberwolves-milwaukee-bucks/494691508
+#EXTINF:-1 group-title="NBA",Memphis Grizzlies vs Toronto Raptors
+https://isportsurge.ws/watch/nba/toronto-raptors-memphis-grizzlies/494691216
+#EXTINF:-1 group-title="NCAA Men",Seton Hall Pirates vs St. John's Red Storm
+https://isportsurge.ws/watch/ncaa/seton-hall-pirates-st-johns-red-storm/494742316
+#EXTINF:-1 group-title="NCAA Men",Arizona State Sun Devils vs Idaho Vandals
+https://isportsurge.ws/watch/ncaa/idaho-vandals-arizona-state-sun-devils/494742024
+#EXTINF:-1 group-title="NBA",Phoenix Suns vs Indiana Pacers
+https://isportsurge.ws/watch/nba/indiana-pacers-phoenix-suns/494692092
+#EXTINF:-1 group-title="NCAAF",New Mexico Lobos vs Liberty Flames
+https://isportsurge.ws/watch/cfb/liberty-flames-new-mexico-lobos/500037152
+#EXTINF:-1 group-title="NBA",Los Angeles Lakers vs Denver Nuggets
+https://isportsurge.ws/watch/nba/los-angeles-lakers-denver-nuggets/494692384
+#EXTINF:-1 group-title="NBA",Sacramento Kings vs Dallas Mavericks
+https://isportsurge.ws/watch/nba/sacramento-kings-dallas-mavericks/494692676
+#EXTINF:-1 group-title="NBA",Los Angeles Clippers vs Golden State Warriors
+https://isportsurge.ws/watch/nba/golden-state-warriors-los-angeles-clippers/494692968
