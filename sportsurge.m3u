@@ -1,13 +1,19 @@
 #EXTM3U
-# Last updated: 2026-12-24 17:12:01 Eastern Standard Time
+# Last updated: 2026-12-25 15:07:26 Eastern Standard Time
 # Browser-page directory: entries open event webpages, not direct media streams.
 #EXTINF:-1 group-title="NFL",NFL Network
 https://isportsurge.ws/event/nfl/nfl-network-live-streaming-links
-#EXTINF:-1 group-title="Boxing",Jake Paul vs Cedric Doumbe
-https://isportsurge.ws/event/boxing/jake-paul-vs-cedric-doumbe-live-streaming-links
-#EXTINF:-1 group-title="NCAAF",Tulane Green Wave vs Wyoming Cowboys
-https://isportsurge.ws/watch/cfb/wyoming-cowboys-tulane-green-wave/500106356
-#EXTINF:-1 group-title="NCAAF",UNLV Rebels vs San Diego State Aztecs
-https://isportsurge.ws/watch/cfb/unlv-rebels-san-diego-state-aztecs/500106648
-#EXTINF:-1 group-title="NFL",Philadelphia Eagles vs Houston Texans
-https://isportsurge.ws/watch/nfl/philadelphia-eagles-houston-texans/449498376
+#EXTINF:-1 group-title="NBA",Boston Celtics vs Miami Heat
+https://isportsurge.ws/watch/nba/miami-heat-boston-celtics/500121540
+#EXTINF:-1 group-title="NFL",Chicago Bears vs Green Bay Packers
+https://isportsurge.ws/watch/nfl/green-bay-packers-chicago-bears/449498668
+#EXTINF:-1 group-title="NFL",Denver Broncos vs Buffalo Bills
+https://isportsurge.ws/watch/nfl/denver-broncos-buffalo-bills/449498960
+#EXTINF:-1 group-title="NBA",Los Angeles Lakers vs Philadelphia 76ers
+https://isportsurge.ws/watch/nba/los-angeles-lakers-philadelphia-76ers/500121832
+#EXTINF:-1 group-title="NBA",Minnesota Timberwolves vs Oklahoma City Thunder
+https://isportsurge.ws/watch/nba/minnesota-timberwolves-oklahoma-city-thunder/500122124
+#EXTINF:-1 group-title="NFL",Seattle Seahawks vs Los Angeles Rams
+https://isportsurge.ws/watch/nfl/seattle-seahawks-los-angeles-rams/449499252
+#EXTINF:-1 group-title="NBA",Golden State Warriors vs Denver Nuggets
+https://isportsurge.ws/watch/nba/golden-state-warriors-denver-nuggets/500122416
