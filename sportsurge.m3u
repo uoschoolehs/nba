@@ -1,25 +1,75 @@
 #EXTM3U
-# Last updated: 2026-12-27 01:14:32 Eastern Standard Time
+# Last updated: 2026-12-27 13:51:25 Eastern Standard Time
 # Browser-page directory: entries open event webpages, not direct media streams.
-#EXTINF:-1 group-title="NFL",Baltimore Ravens vs Cleveland Browns
-https://isportsurge.ws/watch/nfl/cleveland-browns-baltimore-ravens/449499544
-#EXTINF:-1 group-title="NFL",Miami Dolphins vs Los Angeles Chargers
-https://isportsurge.ws/watch/nfl/los-angeles-chargers-miami-dolphins/449499836
-#EXTINF:-1 group-title="NFL",New Orleans Saints vs Arizona Cardinals
-https://isportsurge.ws/watch/nfl/new-orleans-saints-arizona-cardinals/449500128
-#EXTINF:-1 group-title="NFL",New York Jets vs New England Patriots
-https://isportsurge.ws/watch/nfl/new-york-jets-new-england-patriots/449500420
+#EXTINF:-1 group-title="NFL",NFL Network
+https://isportsurge.ws/event/nfl/nfl-network-live-streaming-links
+#EXTINF:-1 group-title="NFL",NFL Redzone
+https://isportsurge.ws/event/nfl/nfl-redzone-live-streaming-links
 #EXTINF:-1 group-title="NFL",Atlanta Falcons vs Tampa Bay Buccaneers
 https://isportsurge.ws/watch/nfl/atlanta-falcons-tampa-bay-buccaneers/449501880
 #EXTINF:-1 group-title="NFL",Pittsburgh Steelers vs Carolina Panthers
 https://isportsurge.ws/watch/nfl/carolina-panthers-pittsburgh-steelers/449502756
+#EXTINF:-1 group-title="NFL",New York Jets vs New England Patriots
+https://isportsurge.ws/watch/nfl/new-york-jets-new-england-patriots/449500420
+#EXTINF:-1 group-title="NFL",New Orleans Saints vs Arizona Cardinals
+https://isportsurge.ws/watch/nfl/new-orleans-saints-arizona-cardinals/449500128
+#EXTINF:-1 group-title="NFL",Miami Dolphins vs Los Angeles Chargers
+https://isportsurge.ws/watch/nfl/los-angeles-chargers-miami-dolphins/449499836
+#EXTINF:-1 group-title="NFL",Baltimore Ravens vs Cleveland Browns
+https://isportsurge.ws/watch/nfl/cleveland-browns-baltimore-ravens/449499544
+#EXTINF:-1 group-title="NCAA Men",Duquesne Dukes vs Cleary Cougars
+https://isportsurge.ws/watch/ncaa/cleary-cougars-duquesne-dukes/501586504
 #EXTINF:-1 group-title="U20 World Championship Group B",Latvia U20 vs Czechia U20
 https://isportsurge.ws/watch/u20-world-championship-group-b/latvia-u20-czechia-u20/500678092
 #EXTINF:-1 group-title="NHL",Chicago Blackhawks vs Philadelphia Flyers
 https://isportsurge.ws/watch/nhl/philadelphia-flyers-chicago-blackhawks/445002452
-#EXTINF:-1 group-title="NBA",Houston Rockets vs Oklahoma City Thunder
-https://isportsurge.ws/watch/nba/oklahoma-city-thunder-houston-rockets/500679844
+#EXTINF:-1 group-title="NCAA Women",LSU Tigers vs Alcorn State Braves
+https://isportsurge.ws/watch/ncaa-women/alcorn-state-braves-lsu-tigers/501591176
+#EXTINF:-1 group-title="NCAA Women",Ole Miss Rebels vs Mississippi Valley State Devilettes
+https://isportsurge.ws/watch/ncaa-women/mississippi-valley-state-devilettes-ole-miss-rebels/501591760
 #EXTINF:-1 group-title="U20 World Championship Group A",Slovakia U20 vs Sweden U20
 https://isportsurge.ws/watch/u20-world-championship-group-a/sweden-u20-slovakia-u20/500677508
+#EXTINF:-1 group-title="NBA",Houston Rockets vs Oklahoma City Thunder
+https://isportsurge.ws/watch/nba/oklahoma-city-thunder-houston-rockets/500679844
+#EXTINF:-1 group-title="NFL",Las Vegas Raiders vs Tennessee Titans
+https://isportsurge.ws/watch/nfl/tennessee-titans-las-vegas-raiders/449500712
+#EXTINF:-1 group-title="NFL",Kansas City Chiefs vs San Francisco 49ers
+https://isportsurge.ws/watch/nfl/kansas-city-chiefs-san-francisco-49ers/449501004
+#EXTINF:-1 group-title="NHL",St. Louis Blues vs New York Rangers
+https://isportsurge.ws/watch/nhl/new-york-rangers-st-louis-blues/445003036
+#EXTINF:-1 group-title="NBA",Cleveland Cavaliers vs Washington Wizards
+https://isportsurge.ws/watch/nba/cleveland-cavaliers-washington-wizards/500680136
 #EXTINF:-1 group-title="U20 World Championship Group B",Switzerland U20 vs Norway U20
 https://isportsurge.ws/watch/u20-world-championship-group-b/norway-u20-switzerland-u20/500678384
+#EXTINF:-1 group-title="NHL",Columbus Blue Jackets vs Edmonton Oilers
+https://isportsurge.ws/watch/nhl/edmonton-oilers-columbus-blue-jackets/445002744
+#EXTINF:-1 group-title="NBA",Miami Heat vs Charlotte Hornets
+https://isportsurge.ws/watch/nba/miami-heat-charlotte-hornets/500680428
+#EXTINF:-1 group-title="NBA",New York Knicks vs Brooklyn Nets
+https://isportsurge.ws/watch/nba/brooklyn-nets-new-york-knicks/500680720
+#EXTINF:-1 group-title="NBA",Orlando Magic vs Milwaukee Bucks
+https://isportsurge.ws/watch/nba/orlando-magic-milwaukee-bucks/500681012
+#EXTINF:-1 group-title="NBA",Sacramento Kings vs Utah Jazz
+https://isportsurge.ws/watch/nba/utah-jazz-sacramento-kings/500681304
+#EXTINF:-1 group-title="NBA",Detroit Pistons vs Portland Trail Blazers
+https://isportsurge.ws/watch/nba/detroit-pistons-portland-trail-blazers/500681596
+#EXTINF:-1 group-title="NHL",New York Islanders vs Ottawa Senators
+https://isportsurge.ws/watch/nhl/new-york-islanders-ottawa-senators/445003912
+#EXTINF:-1 group-title="NHL",New Jersey Devils vs Boston Bruins
+https://isportsurge.ws/watch/nhl/new-jersey-devils-boston-bruins/445003620
+#EXTINF:-1 group-title="NHL",Montréal Canadiens vs Dallas Stars
+https://isportsurge.ws/watch/nhl/montreal-canadiens-dallas-stars/445003328
+#EXTINF:-1 group-title="NBA",San Antonio Spurs vs Atlanta Hawks
+https://isportsurge.ws/watch/nba/san-antonio-spurs-atlanta-hawks/500681888
+#EXTINF:-1 group-title="NHL",Anaheim Ducks vs Colorado Avalanche
+https://isportsurge.ws/watch/nhl/colorado-avalanche-anaheim-ducks/445004204
+#EXTINF:-1 group-title="NBA",Denver Nuggets vs Indiana Pacers
+https://isportsurge.ws/watch/nba/indiana-pacers-denver-nuggets/500682180
+#EXTINF:-1 group-title="NFL",Dallas Cowboys vs Jacksonville Jaguars
+https://isportsurge.ws/watch/nfl/dallas-cowboys-jacksonville-jaguars/449501296
+#EXTINF:-1 group-title="NBA",Golden State Warriors vs Minnesota Timberwolves
+https://isportsurge.ws/watch/nba/golden-state-warriors-minnesota-timberwolves/500682472
+#EXTINF:-1 group-title="NBA",Los Angeles Clippers vs Philadelphia 76ers
+https://isportsurge.ws/watch/nba/los-angeles-clippers-philadelphia-76ers/500682764
+#EXTINF:-1 group-title="NBA",Los Angeles Lakers vs Memphis Grizzlies
+https://isportsurge.ws/watch/nba/los-angeles-lakers-memphis-grizzlies/500683056
