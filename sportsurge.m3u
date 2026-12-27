@@ -1,15 +1,25 @@
 #EXTM3U
-# Last updated: 2026-12-25 21:07:40 Eastern Standard Time
+# Last updated: 2026-12-27 01:14:32 Eastern Standard Time
 # Browser-page directory: entries open event webpages, not direct media streams.
-#EXTINF:-1 group-title="NFL",NFL Network
-https://isportsurge.ws/event/nfl/nfl-network-live-streaming-links
-#EXTINF:-1 group-title="WWE",Friday Night SmackDown
-https://isportsurge.ws/event/wwe/friday-night-smackdown-live-streaming-links
-#EXTINF:-1 group-title="NFL",Seattle Seahawks vs Los Angeles Rams
-https://isportsurge.ws/watch/nfl/seattle-seahawks-los-angeles-rams/449499252
-#EXTINF:-1 group-title="NBA",Minnesota Timberwolves vs Oklahoma City Thunder
-https://isportsurge.ws/watch/nba/minnesota-timberwolves-oklahoma-city-thunder/500122124
-#EXTINF:-1 group-title="NBA",Golden State Warriors vs Denver Nuggets
-https://isportsurge.ws/watch/nba/golden-state-warriors-denver-nuggets/500122416
-#EXTINF:-1 group-title="NCAAF",Northwestern Wildcats vs Virginia Cavaliers
-https://isportsurge.ws/watch/cfb/virginia-cavaliers-northwestern-wildcats/500571220
+#EXTINF:-1 group-title="NFL",Baltimore Ravens vs Cleveland Browns
+https://isportsurge.ws/watch/nfl/cleveland-browns-baltimore-ravens/449499544
+#EXTINF:-1 group-title="NFL",Miami Dolphins vs Los Angeles Chargers
+https://isportsurge.ws/watch/nfl/los-angeles-chargers-miami-dolphins/449499836
+#EXTINF:-1 group-title="NFL",New Orleans Saints vs Arizona Cardinals
+https://isportsurge.ws/watch/nfl/new-orleans-saints-arizona-cardinals/449500128
+#EXTINF:-1 group-title="NFL",New York Jets vs New England Patriots
+https://isportsurge.ws/watch/nfl/new-york-jets-new-england-patriots/449500420
+#EXTINF:-1 group-title="NFL",Atlanta Falcons vs Tampa Bay Buccaneers
+https://isportsurge.ws/watch/nfl/atlanta-falcons-tampa-bay-buccaneers/449501880
+#EXTINF:-1 group-title="NFL",Pittsburgh Steelers vs Carolina Panthers
+https://isportsurge.ws/watch/nfl/carolina-panthers-pittsburgh-steelers/449502756
+#EXTINF:-1 group-title="U20 World Championship Group B",Latvia U20 vs Czechia U20
+https://isportsurge.ws/watch/u20-world-championship-group-b/latvia-u20-czechia-u20/500678092
+#EXTINF:-1 group-title="NHL",Chicago Blackhawks vs Philadelphia Flyers
+https://isportsurge.ws/watch/nhl/philadelphia-flyers-chicago-blackhawks/445002452
+#EXTINF:-1 group-title="NBA",Houston Rockets vs Oklahoma City Thunder
+https://isportsurge.ws/watch/nba/oklahoma-city-thunder-houston-rockets/500679844
+#EXTINF:-1 group-title="U20 World Championship Group A",Slovakia U20 vs Sweden U20
+https://isportsurge.ws/watch/u20-world-championship-group-a/sweden-u20-slovakia-u20/500677508
+#EXTINF:-1 group-title="U20 World Championship Group B",Switzerland U20 vs Norway U20
+https://isportsurge.ws/watch/u20-world-championship-group-b/norway-u20-switzerland-u20/500678384
