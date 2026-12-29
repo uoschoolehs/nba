@@ -1,96 +1,796 @@
 #EXTM3U
-# Last updated: 2026-12-29 02:07:49
-#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Blackburn Rovers vs Wrexham (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_blackburn-rovers-vs-wrexham_Blackburn_Rovers_vs_Wrexham" x-open="browser" group-title="Live Events",[EFL Championship] Blackburn Rovers vs Wrexham (Main)
+# Last updated: 2026-12-29 14:35:49
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Hull City (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_leeds-united-vs-hull-city_Leeds_United_vs_Hull_City" x-open="browser" group-title="Live Events",[Premier League] Leeds United vs Hull City (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/soccer/leeds-united-vs-hull-city1080p
+
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Hull City (Back up: Sky Sports+ HD)" tvg-logo="https://strmfree.st/thumbnails/soccer_leeds-united-vs-hull-city_Leeds_United_vs_Hull_City" x-open="browser" group-title="Live Events",[Premier League] Leeds United vs Hull City (Back up: Sky Sports+ HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/pl/2026-12-29/hul-lee
+
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Leeds United vs Hull City (Back up: Sky Sports+ SD)" tvg-logo="https://strmfree.st/thumbnails/soccer_leeds-united-vs-hull-city_Leeds_United_vs_Hull_City" x-open="browser" group-title="Live Events",[Premier League] Leeds United vs Hull City (Back up: Sky Sports+ SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/pl/2026-12-29/hul-lee_540p
+
+#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Brighton & Hove Albion vs Tottenham Hotspur (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_brighton-hove-albion-vs-tottenham-hotspur_Brighton__Hove_Albion_vs_Totte" x-open="browser" group-title="Live Events",[Premier League] Brighton & Hove Albion vs Tottenham Hotspur (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/soccer/brighton-hove-albion-vs-tottenham-hotspur1080p
+
+#EXTINF:-1 tvg-chno="5" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Brighton & Hove Albion vs Tottenham Hotspur (Back up: Sky Sports Main Event HD)" tvg-logo="https://strmfree.st/thumbnails/soccer_brighton-hove-albion-vs-tottenham-hotspur_Brighton__Hove_Albion_vs_Totte" x-open="browser" group-title="Live Events",[Premier League] Brighton & Hove Albion vs Tottenham Hotspur (Back up: Sky Sports Main Event HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/pl/2026-12-29/tot-bha
+
+#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Brighton & Hove Albion vs Tottenham Hotspur (Back up: Sky Sports Main Event SD)" tvg-logo="https://strmfree.st/thumbnails/soccer_brighton-hove-albion-vs-tottenham-hotspur_Brighton__Hove_Albion_vs_Totte" x-open="browser" group-title="Live Events",[Premier League] Brighton & Hove Albion vs Tottenham Hotspur (Back up: Sky Sports Main Event SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/pl/2026-12-29/tot-bha_540p
+
+#EXTINF:-1 tvg-chno="7" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Manchester City vs Everton (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_manchester-city-vs-everton_Manchester_City_vs_Everton" x-open="browser" group-title="Live Events",[Premier League] Manchester City vs Everton (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/soccer/manchester-city-vs-everton1080p
+
+#EXTINF:-1 tvg-chno="8" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Manchester City vs Everton (Back up: Sky Sports Premier League HD)" tvg-logo="https://strmfree.st/thumbnails/soccer_manchester-city-vs-everton_Manchester_City_vs_Everton" x-open="browser" group-title="Live Events",[Premier League] Manchester City vs Everton (Back up: Sky Sports Premier League HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/pl/2026-12-29/eve-mci
+
+#EXTINF:-1 tvg-chno="9" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Manchester City vs Everton (Back up: Sky Sports Premier League SD)" tvg-logo="https://strmfree.st/thumbnails/soccer_manchester-city-vs-everton_Manchester_City_vs_Everton" x-open="browser" group-title="Live Events",[Premier League] Manchester City vs Everton (Back up: Sky Sports Premier League SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/pl/2026-12-29/eve-mci_540p
+
+#EXTINF:-1 tvg-chno="10" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Blackburn Rovers vs Wrexham (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_blackburn-rovers-vs-wrexham_Blackburn_Rovers_vs_Wrexham" x-open="browser" group-title="Live Events",[EFL Championship] Blackburn Rovers vs Wrexham (Main)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/soccer/blackburn-rovers-vs-wrexham1080p
 
-#EXTINF:-1 tvg-chno="2" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Virginia Cavaliers vs Clemson Tigers (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_virginia-cavaliers-vs-clemson-tigers_Virginia_Cavaliers_vs_Clemson_" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Virginia Cavaliers vs Clemson Tigers (Main)
+#EXTINF:-1 tvg-chno="11" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Blackburn Rovers vs Wrexham (Back up: Sky Sports Football HD)" tvg-logo="https://strmfree.st/thumbnails/soccer_blackburn-rovers-vs-wrexham_Blackburn_Rovers_vs_Wrexham" x-open="browser" group-title="Live Events",[EFL Championship] Blackburn Rovers vs Wrexham (Back up: Sky Sports Football HD)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://strmfree.st/embed/basketball/virginia-cavaliers-vs-clemson-tigers1080p
+https://streamer.st/embed/efl-championship/2026-12-29/wxm-blk
 
-#EXTINF:-1 tvg-chno="3" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Virginia Cavaliers vs Clemson Tigers (Back up: ESPN2 HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_virginia-cavaliers-vs-clemson-tigers_Virginia_Cavaliers_vs_Clemson_" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Virginia Cavaliers vs Clemson Tigers (Back up: ESPN2 HD)
+#EXTINF:-1 tvg-chno="12" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Blackburn Rovers vs Wrexham (Back up: Sky Sports Football SD)" tvg-logo="https://strmfree.st/thumbnails/soccer_blackburn-rovers-vs-wrexham_Blackburn_Rovers_vs_Wrexham" x-open="browser" group-title="Live Events",[EFL Championship] Blackburn Rovers vs Wrexham (Back up: Sky Sports Football SD)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streamer.st/embed/cbb/2026-12-29/uva-clem
+https://streamer.st/embed/efl-championship/2026-12-29/wxm-blk_540p
 
-#EXTINF:-1 tvg-chno="4" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Virginia Cavaliers vs Clemson Tigers (Back up: ESPN2 SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_virginia-cavaliers-vs-clemson-tigers_Virginia_Cavaliers_vs_Clemson_" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Virginia Cavaliers vs Clemson Tigers (Back up: ESPN2 SD)
+#EXTINF:-1 tvg-chno="13" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Stoke City vs Bristol City (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_stoke-city-vs-bristol-city_Stoke_City_vs_Bristol_City" x-open="browser" group-title="Live Events",[EFL Championship] Stoke City vs Bristol City (Main)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://streamer.st/embed/cbb/2026-12-29/uva-clem_540p
+https://strmfree.st/embed/soccer/stoke-city-vs-bristol-city1080p
 
-#EXTINF:-1 tvg-chno="5" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Texas A&M-Corpus Christi Islanders vs Houston Cougars (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_texas-am-corpus-christi-islanders-vs-houston-cougars_Texas_AM-Corpus_Christi_Island" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Texas A&M-Corpus Christi Islanders vs Houston Cougars (Main)
+#EXTINF:-1 tvg-chno="14" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Lincoln City vs Burnley (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_lincoln-city-vs-burnley_Lincoln_City_vs_Burnley" x-open="browser" group-title="Live Events",[EFL Championship] Lincoln City vs Burnley (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/soccer/lincoln-city-vs-burnley1080p
+
+#EXTINF:-1 tvg-chno="15" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Sheffield United vs Derby County (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_sheffield-united-vs-derby-county_Sheffield_United_vs_Derby_Coun" x-open="browser" group-title="Live Events",[EFL Championship] Sheffield United vs Derby County (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/soccer/sheffield-united-vs-derby-county1080p
+
+#EXTINF:-1 tvg-chno="16" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Bolton Wanderers vs Middlesbrough (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_bolton-wanderers-vs-middlesbrough_Bolton_Wanderers_vs_Middlesbro" x-open="browser" group-title="Live Events",[EFL Championship] Bolton Wanderers vs Middlesbrough (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/soccer/bolton-wanderers-vs-middlesbrough1080p
+
+#EXTINF:-1 tvg-chno="17" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Portsmouth vs Millwall (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_portsmouth-vs-millwall_Portsmouth_vs_Millwall" x-open="browser" group-title="Live Events",[EFL Championship] Portsmouth vs Millwall (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/soccer/portsmouth-vs-millwall1080p
+
+#EXTINF:-1 tvg-chno="18" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Charlton Athletic vs Norwich City (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_charlton-athletic-vs-norwich-city_Charlton_Athletic_vs_Norwich_C" x-open="browser" group-title="Live Events",[EFL Championship] Charlton Athletic vs Norwich City (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/soccer/charlton-athletic-vs-norwich-city1080p
+
+#EXTINF:-1 tvg-chno="19" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Queens Park Rangers vs Swansea City (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_queens-park-rangers-vs-swansea-city_Queens_Park_Rangers_vs_Swansea" x-open="browser" group-title="Live Events",[EFL Championship] Queens Park Rangers vs Swansea City (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/soccer/queens-park-rangers-vs-swansea-city1080p
+
+#EXTINF:-1 tvg-chno="20" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Queens Park Rangers vs Swansea City (Back up: Sky Sports HD)" tvg-logo="https://strmfree.st/thumbnails/soccer_queens-park-rangers-vs-swansea-city_Queens_Park_Rangers_vs_Swansea" x-open="browser" group-title="Live Events",[EFL Championship] Queens Park Rangers vs Swansea City (Back up: Sky Sports HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/efl-championship/2026-12-29/swa-qpr
+
+#EXTINF:-1 tvg-chno="21" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Queens Park Rangers vs Swansea City (Back up: Sky Sports SD)" tvg-logo="https://strmfree.st/thumbnails/soccer_queens-park-rangers-vs-swansea-city_Queens_Park_Rangers_vs_Swansea" x-open="browser" group-title="Live Events",[EFL Championship] Queens Park Rangers vs Swansea City (Back up: Sky Sports SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/efl-championship/2026-12-29/swa-qpr_540p
+
+#EXTINF:-1 tvg-chno="22" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Wolverhampton Wanderers vs Watford (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_wolverhampton-wanderers-vs-watford_Wolverhampton_Wanderers_vs_Wat" x-open="browser" group-title="Live Events",[EFL Championship] Wolverhampton Wanderers vs Watford (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/soccer/wolverhampton-wanderers-vs-watford1080p
+
+#EXTINF:-1 tvg-chno="23" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Wolverhampton Wanderers vs Watford (Back up: Sky Sports HD)" tvg-logo="https://strmfree.st/thumbnails/soccer_wolverhampton-wanderers-vs-watford_Wolverhampton_Wanderers_vs_Wat" x-open="browser" group-title="Live Events",[EFL Championship] Wolverhampton Wanderers vs Watford (Back up: Sky Sports HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/efl-championship/2026-12-29/wat-wol
+
+#EXTINF:-1 tvg-chno="24" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Wolverhampton Wanderers vs Watford (Back up: Sky Sports SD)" tvg-logo="https://strmfree.st/thumbnails/soccer_wolverhampton-wanderers-vs-watford_Wolverhampton_Wanderers_vs_Wat" x-open="browser" group-title="Live Events",[EFL Championship] Wolverhampton Wanderers vs Watford (Back up: Sky Sports SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/efl-championship/2026-12-29/wat-wol_540p
+
+#EXTINF:-1 tvg-chno="25" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Preston North End vs West Bromwich Albion (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_preston-north-end-vs-west-bromwich-albion_Preston_North_End_vs_West_Brom" x-open="browser" group-title="Live Events",[EFL Championship] Preston North End vs West Bromwich Albion (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/soccer/preston-north-end-vs-west-bromwich-albion1080p
+
+#EXTINF:-1 tvg-chno="26" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Preston North End vs West Bromwich Albion (Back up: Sky Sports HD)" tvg-logo="https://strmfree.st/thumbnails/soccer_preston-north-end-vs-west-bromwich-albion_Preston_North_End_vs_West_Brom" x-open="browser" group-title="Live Events",[EFL Championship] Preston North End vs West Bromwich Albion (Back up: Sky Sports HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/efl-championship/2026-12-29/wba-pne
+
+#EXTINF:-1 tvg-chno="27" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Preston North End vs West Bromwich Albion (Back up: Sky Sports SD)" tvg-logo="https://strmfree.st/thumbnails/soccer_preston-north-end-vs-west-bromwich-albion_Preston_North_End_vs_West_Brom" x-open="browser" group-title="Live Events",[EFL Championship] Preston North End vs West Bromwich Albion (Back up: Sky Sports SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/efl-championship/2026-12-29/wba-pne_540p
+
+#EXTINF:-1 tvg-chno="28" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Cardiff City vs Birmingham City (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_cardiff-city-vs-birmingham-city_Cardiff_City_vs_Birmingham_Cit" x-open="browser" group-title="Live Events",[EFL Championship] Cardiff City vs Birmingham City (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/soccer/cardiff-city-vs-birmingham-city1080p
+
+#EXTINF:-1 tvg-chno="29" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] West Ham United vs Southampton (Main)" tvg-logo="https://strmfree.st/thumbnails/soccer_west-ham-united-vs-southampton_West_Ham_United_vs_Southampton" x-open="browser" group-title="Live Events",[EFL Championship] West Ham United vs Southampton (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/soccer/west-ham-united-vs-southampton1080p
+
+#EXTINF:-1 tvg-chno="30" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] West Ham United vs Southampton (Back up: Sky Sports Football HD)" tvg-logo="https://strmfree.st/thumbnails/soccer_west-ham-united-vs-southampton_West_Ham_United_vs_Southampton" x-open="browser" group-title="Live Events",[EFL Championship] West Ham United vs Southampton (Back up: Sky Sports Football HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/efl-championship/2026-12-29/sou-whu
+
+#EXTINF:-1 tvg-chno="31" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] West Ham United vs Southampton (Back up: Sky Sports Football SD)" tvg-logo="https://strmfree.st/thumbnails/soccer_west-ham-united-vs-southampton_West_Ham_United_vs_Southampton" x-open="browser" group-title="Live Events",[EFL Championship] West Ham United vs Southampton (Back up: Sky Sports Football SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/efl-championship/2026-12-29/sou-whu_540p
+
+#EXTINF:-1 tvg-chno="32" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Texas A&M-Corpus Christi Islanders vs Houston Cougars (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_texas-am-corpus-christi-islanders-vs-houston-cougars_Texas_AM-Corpus_Christi_Island" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Texas A&M-Corpus Christi Islanders vs Houston Cougars (Main)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/basketball/texas-am-corpus-christi-islanders-vs-houston-cougars1080p
 
-#EXTINF:-1 tvg-chno="6" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Texas A&M-Corpus Christi Islanders vs Houston Cougars (Back up: ESPN+ HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_texas-am-corpus-christi-islanders-vs-houston-cougars_Texas_AM-Corpus_Christi_Island" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Texas A&M-Corpus Christi Islanders vs Houston Cougars (Back up: ESPN+ HD)
+#EXTINF:-1 tvg-chno="33" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Texas A&M-Corpus Christi Islanders vs Houston Cougars (Back up: ESPN+ HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_texas-am-corpus-christi-islanders-vs-houston-cougars_Texas_AM-Corpus_Christi_Island" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Texas A&M-Corpus Christi Islanders vs Houston Cougars (Back up: ESPN+ HD)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://streamer.st/embed/cbb/2026-12-29/amcc-hou
 
-#EXTINF:-1 tvg-chno="7" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Texas A&M-Corpus Christi Islanders vs Houston Cougars (Back up: ESPN+ SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_texas-am-corpus-christi-islanders-vs-houston-cougars_Texas_AM-Corpus_Christi_Island" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Texas A&M-Corpus Christi Islanders vs Houston Cougars (Back up: ESPN+ SD)
+#EXTINF:-1 tvg-chno="34" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Texas A&M-Corpus Christi Islanders vs Houston Cougars (Back up: ESPN+ SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_texas-am-corpus-christi-islanders-vs-houston-cougars_Texas_AM-Corpus_Christi_Island" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Texas A&M-Corpus Christi Islanders vs Houston Cougars (Back up: ESPN+ SD)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://streamer.st/embed/cbb/2026-12-29/amcc-hou_540p
 
-#EXTINF:-1 tvg-chno="8" tvg-id="NFL.Dummy.us" tvg-name="[NFL] RedZone (Main)" tvg-logo="https://strmfree.st/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" x-open="browser" group-title="Live Events",[NFL] RedZone (Main)
+#EXTINF:-1 tvg-chno="35" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Long Island University Sharks vs Florida Gators (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_long-island-university-sharks-vs-florida-gators_Long_Island_University_Sharks_" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Long Island University Sharks vs Florida Gators (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/long-island-university-sharks-vs-florida-gators1080p
+
+#EXTINF:-1 tvg-chno="36" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Long Island University Sharks vs Florida Gators (Back up: SEC Network HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_long-island-university-sharks-vs-florida-gators_Long_Island_University_Sharks_" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Long Island University Sharks vs Florida Gators (Back up: SEC Network HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/liu-fla
+
+#EXTINF:-1 tvg-chno="37" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Long Island University Sharks vs Florida Gators (Back up: SEC Network SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_long-island-university-sharks-vs-florida-gators_Long_Island_University_Sharks_" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Long Island University Sharks vs Florida Gators (Back up: SEC Network SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/liu-fla_540p
+
+#EXTINF:-1 tvg-chno="38" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Chicago Bulls vs Atlanta Hawks (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_chicago-bulls-vs-atlanta-hawks_Chicago_Bulls_vs_Atlanta_Hawks" x-open="browser" group-title="Live Events",[NBA] Chicago Bulls vs Atlanta Hawks (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/chicago-bulls-vs-atlanta-hawks1080p
+
+#EXTINF:-1 tvg-chno="39" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Chicago Bulls vs Atlanta Hawks (Back up: Home HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_chicago-bulls-vs-atlanta-hawks_Chicago_Bulls_vs_Atlanta_Hawks" x-open="browser" group-title="Live Events",[NBA] Chicago Bulls vs Atlanta Hawks (Back up: Home HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/chi-atl
+
+#EXTINF:-1 tvg-chno="40" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Chicago Bulls vs Atlanta Hawks (Back up: Home SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_chicago-bulls-vs-atlanta-hawks_Chicago_Bulls_vs_Atlanta_Hawks" x-open="browser" group-title="Live Events",[NBA] Chicago Bulls vs Atlanta Hawks (Back up: Home SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/chi-atl_540p
+
+#EXTINF:-1 tvg-chno="41" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Chicago Bulls vs Atlanta Hawks (Back up: Away HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_chicago-bulls-vs-atlanta-hawks_Chicago_Bulls_vs_Atlanta_Hawks" x-open="browser" group-title="Live Events",[NBA] Chicago Bulls vs Atlanta Hawks (Back up: Away HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/chi-atl/away
+
+#EXTINF:-1 tvg-chno="42" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Chicago Bulls vs Atlanta Hawks (Back up: Away SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_chicago-bulls-vs-atlanta-hawks_Chicago_Bulls_vs_Atlanta_Hawks" x-open="browser" group-title="Live Events",[NBA] Chicago Bulls vs Atlanta Hawks (Back up: Away SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/chi-atl/away_540p
+
+#EXTINF:-1 tvg-chno="43" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Orlando Magic vs Charlotte Hornets (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_orlando-magic-vs-charlotte-hornets_Orlando_Magic_vs_Charlotte_Hor" x-open="browser" group-title="Live Events",[NBA] Orlando Magic vs Charlotte Hornets (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/orlando-magic-vs-charlotte-hornets1080p
+
+#EXTINF:-1 tvg-chno="44" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Orlando Magic vs Charlotte Hornets (Back up: Home HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_orlando-magic-vs-charlotte-hornets_Orlando_Magic_vs_Charlotte_Hor" x-open="browser" group-title="Live Events",[NBA] Orlando Magic vs Charlotte Hornets (Back up: Home HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/orl-cha
+
+#EXTINF:-1 tvg-chno="45" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Orlando Magic vs Charlotte Hornets (Back up: Home SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_orlando-magic-vs-charlotte-hornets_Orlando_Magic_vs_Charlotte_Hor" x-open="browser" group-title="Live Events",[NBA] Orlando Magic vs Charlotte Hornets (Back up: Home SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/orl-cha_540p
+
+#EXTINF:-1 tvg-chno="46" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Orlando Magic vs Charlotte Hornets (Back up: Away HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_orlando-magic-vs-charlotte-hornets_Orlando_Magic_vs_Charlotte_Hor" x-open="browser" group-title="Live Events",[NBA] Orlando Magic vs Charlotte Hornets (Back up: Away HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/orl-cha/away
+
+#EXTINF:-1 tvg-chno="47" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Orlando Magic vs Charlotte Hornets (Back up: Away SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_orlando-magic-vs-charlotte-hornets_Orlando_Magic_vs_Charlotte_Hor" x-open="browser" group-title="Live Events",[NBA] Orlando Magic vs Charlotte Hornets (Back up: Away SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/orl-cha/away_540p
+
+#EXTINF:-1 tvg-chno="48" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] LA Clippers vs Indiana Pacers (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_la-clippers-vs-indiana-pacers_LA_Clippers_vs_Indiana_Pacers" x-open="browser" group-title="Live Events",[NBA] LA Clippers vs Indiana Pacers (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/la-clippers-vs-indiana-pacers1080p
+
+#EXTINF:-1 tvg-chno="49" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] LA Clippers vs Indiana Pacers (Back up: Home HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_la-clippers-vs-indiana-pacers_LA_Clippers_vs_Indiana_Pacers" x-open="browser" group-title="Live Events",[NBA] LA Clippers vs Indiana Pacers (Back up: Home HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/lac-ind
+
+#EXTINF:-1 tvg-chno="50" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] LA Clippers vs Indiana Pacers (Back up: Home SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_la-clippers-vs-indiana-pacers_LA_Clippers_vs_Indiana_Pacers" x-open="browser" group-title="Live Events",[NBA] LA Clippers vs Indiana Pacers (Back up: Home SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/lac-ind_540p
+
+#EXTINF:-1 tvg-chno="51" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] LA Clippers vs Indiana Pacers (Back up: Away HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_la-clippers-vs-indiana-pacers_LA_Clippers_vs_Indiana_Pacers" x-open="browser" group-title="Live Events",[NBA] LA Clippers vs Indiana Pacers (Back up: Away HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/lac-ind/away
+
+#EXTINF:-1 tvg-chno="52" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] LA Clippers vs Indiana Pacers (Back up: Away SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_la-clippers-vs-indiana-pacers_LA_Clippers_vs_Indiana_Pacers" x-open="browser" group-title="Live Events",[NBA] LA Clippers vs Indiana Pacers (Back up: Away SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/lac-ind/away_540p
+
+#EXTINF:-1 tvg-chno="53" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Seattle U Redhawks vs Illinois Fighting Illini (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_seattle-u-redhawks-vs-illinois-fighting-illini_Seattle_U_Redhawks_vs_Illinois" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Seattle U Redhawks vs Illinois Fighting Illini (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/seattle-u-redhawks-vs-illinois-fighting-illini1080p
+
+#EXTINF:-1 tvg-chno="54" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Seattle U Redhawks vs Illinois Fighting Illini (Back up: B1G+ HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_seattle-u-redhawks-vs-illinois-fighting-illini_Seattle_U_Redhawks_vs_Illinois" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Seattle U Redhawks vs Illinois Fighting Illini (Back up: B1G+ HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/sea-ill
+
+#EXTINF:-1 tvg-chno="55" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Seattle U Redhawks vs Illinois Fighting Illini (Back up: B1G+ SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_seattle-u-redhawks-vs-illinois-fighting-illini_Seattle_U_Redhawks_vs_Illinois" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Seattle U Redhawks vs Illinois Fighting Illini (Back up: B1G+ SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/sea-ill_540p
+
+#EXTINF:-1 tvg-chno="56" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Norfolk State Spartans vs Tennessee Volunteers (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_norfolk-state-spartans-vs-tennessee-volunteers_Norfolk_State_Spartans_vs_Tenn" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Norfolk State Spartans vs Tennessee Volunteers (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/norfolk-state-spartans-vs-tennessee-volunteers1080p
+
+#EXTINF:-1 tvg-chno="57" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Norfolk State Spartans vs Tennessee Volunteers (Back up: SECN+ HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_norfolk-state-spartans-vs-tennessee-volunteers_Norfolk_State_Spartans_vs_Tenn" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Norfolk State Spartans vs Tennessee Volunteers (Back up: SECN+ HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/norf-tenn
+
+#EXTINF:-1 tvg-chno="58" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Norfolk State Spartans vs Tennessee Volunteers (Back up: SECN+ SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_norfolk-state-spartans-vs-tennessee-volunteers_Norfolk_State_Spartans_vs_Tenn" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Norfolk State Spartans vs Tennessee Volunteers (Back up: SECN+ SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/norf-tenn_540p
+
+#EXTINF:-1 tvg-chno="59" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Miami Heat vs Dallas Mavericks (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_miami-heat-vs-dallas-mavericks_Miami_Heat_vs_Dallas_Mavericks" x-open="browser" group-title="Live Events",[NBA] Miami Heat vs Dallas Mavericks (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/miami-heat-vs-dallas-mavericks1080p
+
+#EXTINF:-1 tvg-chno="60" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Miami Heat vs Dallas Mavericks (Back up: NBC HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_miami-heat-vs-dallas-mavericks_Miami_Heat_vs_Dallas_Mavericks" x-open="browser" group-title="Live Events",[NBA] Miami Heat vs Dallas Mavericks (Back up: NBC HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/mia-dal
+
+#EXTINF:-1 tvg-chno="61" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Miami Heat vs Dallas Mavericks (Back up: NBC SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_miami-heat-vs-dallas-mavericks_Miami_Heat_vs_Dallas_Mavericks" x-open="browser" group-title="Live Events",[NBA] Miami Heat vs Dallas Mavericks (Back up: NBC SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/mia-dal_540p
+
+#EXTINF:-1 tvg-chno="62" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] San Antonio Spurs vs Memphis Grizzlies (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_san-antonio-spurs-vs-memphis-grizzlies_San_Antonio_Spurs_vs_Memphis_G" x-open="browser" group-title="Live Events",[NBA] San Antonio Spurs vs Memphis Grizzlies (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/san-antonio-spurs-vs-memphis-grizzlies1080p
+
+#EXTINF:-1 tvg-chno="63" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] San Antonio Spurs vs Memphis Grizzlies (Back up: Home HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_san-antonio-spurs-vs-memphis-grizzlies_San_Antonio_Spurs_vs_Memphis_G" x-open="browser" group-title="Live Events",[NBA] San Antonio Spurs vs Memphis Grizzlies (Back up: Home HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/sa-mem
+
+#EXTINF:-1 tvg-chno="64" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] San Antonio Spurs vs Memphis Grizzlies (Back up: Home SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_san-antonio-spurs-vs-memphis-grizzlies_San_Antonio_Spurs_vs_Memphis_G" x-open="browser" group-title="Live Events",[NBA] San Antonio Spurs vs Memphis Grizzlies (Back up: Home SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/sa-mem_540p
+
+#EXTINF:-1 tvg-chno="65" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] San Antonio Spurs vs Memphis Grizzlies (Back up: Away HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_san-antonio-spurs-vs-memphis-grizzlies_San_Antonio_Spurs_vs_Memphis_G" x-open="browser" group-title="Live Events",[NBA] San Antonio Spurs vs Memphis Grizzlies (Back up: Away HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/sa-mem/away
+
+#EXTINF:-1 tvg-chno="66" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] San Antonio Spurs vs Memphis Grizzlies (Back up: Away SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_san-antonio-spurs-vs-memphis-grizzlies_San_Antonio_Spurs_vs_Memphis_G" x-open="browser" group-title="Live Events",[NBA] San Antonio Spurs vs Memphis Grizzlies (Back up: Away SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/sa-mem/away_540p
+
+#EXTINF:-1 tvg-chno="67" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Milwaukee Bucks vs Oklahoma City Thunder (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_milwaukee-bucks-vs-oklahoma-city-thunder_Milwaukee_Bucks_vs_Oklahoma_Ci" x-open="browser" group-title="Live Events",[NBA] Milwaukee Bucks vs Oklahoma City Thunder (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/milwaukee-bucks-vs-oklahoma-city-thunder1080p
+
+#EXTINF:-1 tvg-chno="68" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Milwaukee Bucks vs Oklahoma City Thunder (Back up: Home HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_milwaukee-bucks-vs-oklahoma-city-thunder_Milwaukee_Bucks_vs_Oklahoma_Ci" x-open="browser" group-title="Live Events",[NBA] Milwaukee Bucks vs Oklahoma City Thunder (Back up: Home HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/mil-okc
+
+#EXTINF:-1 tvg-chno="69" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Milwaukee Bucks vs Oklahoma City Thunder (Back up: Home SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_milwaukee-bucks-vs-oklahoma-city-thunder_Milwaukee_Bucks_vs_Oklahoma_Ci" x-open="browser" group-title="Live Events",[NBA] Milwaukee Bucks vs Oklahoma City Thunder (Back up: Home SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/mil-okc_540p
+
+#EXTINF:-1 tvg-chno="70" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Milwaukee Bucks vs Oklahoma City Thunder (Back up: Away HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_milwaukee-bucks-vs-oklahoma-city-thunder_Milwaukee_Bucks_vs_Oklahoma_Ci" x-open="browser" group-title="Live Events",[NBA] Milwaukee Bucks vs Oklahoma City Thunder (Back up: Away HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/mil-okc/away
+
+#EXTINF:-1 tvg-chno="71" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Milwaukee Bucks vs Oklahoma City Thunder (Back up: Away SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_milwaukee-bucks-vs-oklahoma-city-thunder_Milwaukee_Bucks_vs_Oklahoma_Ci" x-open="browser" group-title="Live Events",[NBA] Milwaukee Bucks vs Oklahoma City Thunder (Back up: Away SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/mil-okc/away_540p
+
+#EXTINF:-1 tvg-chno="72" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] East Texas A&M Lions vs Texas Longhorns (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_east-texas-am-lions-vs-texas-longhorns_East_Texas_AM_Lions_vs_Texas_L" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] East Texas A&M Lions vs Texas Longhorns (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/east-texas-am-lions-vs-texas-longhorns1080p
+
+#EXTINF:-1 tvg-chno="73" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] East Texas A&M Lions vs Texas Longhorns (Back up: SECN+ HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_east-texas-am-lions-vs-texas-longhorns_East_Texas_AM_Lions_vs_Texas_L" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] East Texas A&M Lions vs Texas Longhorns (Back up: SECN+ HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/etam-tex
+
+#EXTINF:-1 tvg-chno="74" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] East Texas A&M Lions vs Texas Longhorns (Back up: SECN+ SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_east-texas-am-lions-vs-texas-longhorns_East_Texas_AM_Lions_vs_Texas_L" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] East Texas A&M Lions vs Texas Longhorns (Back up: SECN+ SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/etam-tex_540p
+
+#EXTINF:-1 tvg-chno="75" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Pennsylvania Quakers vs Michigan State Spartans (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_pennsylvania-quakers-vs-michigan-state-spartans_Pennsylvania_Quakers_vs_Michig" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Pennsylvania Quakers vs Michigan State Spartans (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/pennsylvania-quakers-vs-michigan-state-spartans1080p
+
+#EXTINF:-1 tvg-chno="76" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Pennsylvania Quakers vs Michigan State Spartans (Back up: FS1 HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_pennsylvania-quakers-vs-michigan-state-spartans_Pennsylvania_Quakers_vs_Michig" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Pennsylvania Quakers vs Michigan State Spartans (Back up: FS1 HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/penn-msu
+
+#EXTINF:-1 tvg-chno="77" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Pennsylvania Quakers vs Michigan State Spartans (Back up: FS1 SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_pennsylvania-quakers-vs-michigan-state-spartans_Pennsylvania_Quakers_vs_Michig" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Pennsylvania Quakers vs Michigan State Spartans (Back up: FS1 SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/penn-msu_540p
+
+#EXTINF:-1 tvg-chno="78" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Alcorn State Braves vs Vanderbilt Commodores (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_alcorn-state-braves-vs-vanderbilt-commodores_Alcorn_State_Braves_vs_Vanderb" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Alcorn State Braves vs Vanderbilt Commodores (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/alcorn-state-braves-vs-vanderbilt-commodores1080p
+
+#EXTINF:-1 tvg-chno="79" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Alcorn State Braves vs Vanderbilt Commodores (Back up: SEC Network HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_alcorn-state-braves-vs-vanderbilt-commodores_Alcorn_State_Braves_vs_Vanderb" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Alcorn State Braves vs Vanderbilt Commodores (Back up: SEC Network HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/alcn-van
+
+#EXTINF:-1 tvg-chno="80" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Alcorn State Braves vs Vanderbilt Commodores (Back up: SEC Network SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_alcorn-state-braves-vs-vanderbilt-commodores_Alcorn_State_Braves_vs_Vanderb" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Alcorn State Braves vs Vanderbilt Commodores (Back up: SEC Network SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/alcn-van_540p
+
+#EXTINF:-1 tvg-chno="81" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] LSU New Orleans Privateers vs Kansas Jayhawks (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_lsu-new-orleans-privateers-vs-kansas-jayhawks_LSU_New_Orleans_Privateers_vs_" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] LSU New Orleans Privateers vs Kansas Jayhawks (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/lsu-new-orleans-privateers-vs-kansas-jayhawks1080p
+
+#EXTINF:-1 tvg-chno="82" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] LSU New Orleans Privateers vs Kansas Jayhawks (Back up: ESPN2 HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_lsu-new-orleans-privateers-vs-kansas-jayhawks_LSU_New_Orleans_Privateers_vs_" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] LSU New Orleans Privateers vs Kansas Jayhawks (Back up: ESPN2 HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/nola-ku
+
+#EXTINF:-1 tvg-chno="83" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] LSU New Orleans Privateers vs Kansas Jayhawks (Back up: ESPN2 SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_lsu-new-orleans-privateers-vs-kansas-jayhawks_LSU_New_Orleans_Privateers_vs_" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] LSU New Orleans Privateers vs Kansas Jayhawks (Back up: ESPN2 SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/nola-ku_540p
+
+#EXTINF:-1 tvg-chno="84" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] NC State Wolfpack vs Miami Hurricanes (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_nc-state-wolfpack-vs-miami-hurricanes_NC_State_Wolfpack_vs_Miami_Hur" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] NC State Wolfpack vs Miami Hurricanes (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/nc-state-wolfpack-vs-miami-hurricanes1080p
+
+#EXTINF:-1 tvg-chno="85" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] NC State Wolfpack vs Miami Hurricanes (Back up: ACC Network HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_nc-state-wolfpack-vs-miami-hurricanes_NC_State_Wolfpack_vs_Miami_Hur" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] NC State Wolfpack vs Miami Hurricanes (Back up: ACC Network HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/ncsu-mia
+
+#EXTINF:-1 tvg-chno="86" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] NC State Wolfpack vs Miami Hurricanes (Back up: ACC Network SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_nc-state-wolfpack-vs-miami-hurricanes_NC_State_Wolfpack_vs_Miami_Hur" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] NC State Wolfpack vs Miami Hurricanes (Back up: ACC Network SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/ncsu-mia_540p
+
+#EXTINF:-1 tvg-chno="87" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Prairie View A&M Panthers vs Texas A&M Aggies (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_prairie-view-am-panthers-vs-texas-am-aggies_Prairie_View_AM_Panthers_vs_Te" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Prairie View A&M Panthers vs Texas A&M Aggies (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/prairie-view-am-panthers-vs-texas-am-aggies1080p
+
+#EXTINF:-1 tvg-chno="88" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Prairie View A&M Panthers vs Texas A&M Aggies (Back up: SECN+ HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_prairie-view-am-panthers-vs-texas-am-aggies_Prairie_View_AM_Panthers_vs_Te" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Prairie View A&M Panthers vs Texas A&M Aggies (Back up: SECN+ HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/pv-tam
+
+#EXTINF:-1 tvg-chno="89" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Prairie View A&M Panthers vs Texas A&M Aggies (Back up: SECN+ SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_prairie-view-am-panthers-vs-texas-am-aggies_Prairie_View_AM_Panthers_vs_Te" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Prairie View A&M Panthers vs Texas A&M Aggies (Back up: SECN+ SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/pv-tam_540p
+
+#EXTINF:-1 tvg-chno="90" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Pacific Tigers vs Utah State Aggies (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_pacific-tigers-vs-utah-state-aggies_Pacific_Tigers_vs_Utah_State_A" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Pacific Tigers vs Utah State Aggies (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/pacific-tigers-vs-utah-state-aggies1080p
+
+#EXTINF:-1 tvg-chno="91" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Pacific Tigers vs Utah State Aggies (Back up: YouTube HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_pacific-tigers-vs-utah-state-aggies_Pacific_Tigers_vs_Utah_State_A" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Pacific Tigers vs Utah State Aggies (Back up: YouTube HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/pac-usu
+
+#EXTINF:-1 tvg-chno="92" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] Pacific Tigers vs Utah State Aggies (Back up: YouTube SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_pacific-tigers-vs-utah-state-aggies_Pacific_Tigers_vs_Utah_State_A" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] Pacific Tigers vs Utah State Aggies (Back up: YouTube SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/pac-usu_540p
+
+#EXTINF:-1 tvg-chno="93" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Brooklyn Nets vs Portland Trail Blazers (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_brooklyn-nets-vs-portland-trail-blazers_Brooklyn_Nets_vs_Portland_Trai" x-open="browser" group-title="Live Events",[NBA] Brooklyn Nets vs Portland Trail Blazers (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/brooklyn-nets-vs-portland-trail-blazers1080p
+
+#EXTINF:-1 tvg-chno="94" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Brooklyn Nets vs Portland Trail Blazers (Back up: Home HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_brooklyn-nets-vs-portland-trail-blazers_Brooklyn_Nets_vs_Portland_Trai" x-open="browser" group-title="Live Events",[NBA] Brooklyn Nets vs Portland Trail Blazers (Back up: Home HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/bkn-por
+
+#EXTINF:-1 tvg-chno="95" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Brooklyn Nets vs Portland Trail Blazers (Back up: Home SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_brooklyn-nets-vs-portland-trail-blazers_Brooklyn_Nets_vs_Portland_Trai" x-open="browser" group-title="Live Events",[NBA] Brooklyn Nets vs Portland Trail Blazers (Back up: Home SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/bkn-por_540p
+
+#EXTINF:-1 tvg-chno="96" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Brooklyn Nets vs Portland Trail Blazers (Back up: Away HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_brooklyn-nets-vs-portland-trail-blazers_Brooklyn_Nets_vs_Portland_Trai" x-open="browser" group-title="Live Events",[NBA] Brooklyn Nets vs Portland Trail Blazers (Back up: Away HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/bkn-por/away
+
+#EXTINF:-1 tvg-chno="97" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Brooklyn Nets vs Portland Trail Blazers (Back up: Away SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_brooklyn-nets-vs-portland-trail-blazers_Brooklyn_Nets_vs_Portland_Trai" x-open="browser" group-title="Live Events",[NBA] Brooklyn Nets vs Portland Trail Blazers (Back up: Away SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/bkn-por/away_540p
+
+#EXTINF:-1 tvg-chno="98" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Philadelphia 76ers vs Sacramento Kings (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_philadelphia-76ers-vs-sacramento-kings_Philadelphia_76ers_vs_Sacramen" x-open="browser" group-title="Live Events",[NBA] Philadelphia 76ers vs Sacramento Kings (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/philadelphia-76ers-vs-sacramento-kings1080p
+
+#EXTINF:-1 tvg-chno="99" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Philadelphia 76ers vs Sacramento Kings (Back up: Home HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_philadelphia-76ers-vs-sacramento-kings_Philadelphia_76ers_vs_Sacramen" x-open="browser" group-title="Live Events",[NBA] Philadelphia 76ers vs Sacramento Kings (Back up: Home HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/phi-sac
+
+#EXTINF:-1 tvg-chno="100" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Philadelphia 76ers vs Sacramento Kings (Back up: Home SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_philadelphia-76ers-vs-sacramento-kings_Philadelphia_76ers_vs_Sacramen" x-open="browser" group-title="Live Events",[NBA] Philadelphia 76ers vs Sacramento Kings (Back up: Home SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/phi-sac_540p
+
+#EXTINF:-1 tvg-chno="101" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Philadelphia 76ers vs Sacramento Kings (Back up: Away HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_philadelphia-76ers-vs-sacramento-kings_Philadelphia_76ers_vs_Sacramen" x-open="browser" group-title="Live Events",[NBA] Philadelphia 76ers vs Sacramento Kings (Back up: Away HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/phi-sac/away
+
+#EXTINF:-1 tvg-chno="102" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Philadelphia 76ers vs Sacramento Kings (Back up: Away SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_philadelphia-76ers-vs-sacramento-kings_Philadelphia_76ers_vs_Sacramen" x-open="browser" group-title="Live Events",[NBA] Philadelphia 76ers vs Sacramento Kings (Back up: Away SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/phi-sac/away_540p
+
+#EXTINF:-1 tvg-chno="103" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] San Diego State Aztecs vs UCLA Bruins (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_san-diego-state-aztecs-vs-ucla-bruins_San_Diego_State_Aztecs_vs_UCLA" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] San Diego State Aztecs vs UCLA Bruins (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/san-diego-state-aztecs-vs-ucla-bruins1080p
+
+#EXTINF:-1 tvg-chno="104" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] San Diego State Aztecs vs UCLA Bruins (Back up: FS1 HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_san-diego-state-aztecs-vs-ucla-bruins_San_Diego_State_Aztecs_vs_UCLA" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] San Diego State Aztecs vs UCLA Bruins (Back up: FS1 HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/sdsu-ucla
+
+#EXTINF:-1 tvg-chno="105" tvg-id="Basketball.Dummy.us" tvg-name="[NCAA Men's Basketball] San Diego State Aztecs vs UCLA Bruins (Back up: FS1 SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_san-diego-state-aztecs-vs-ucla-bruins_San_Diego_State_Aztecs_vs_UCLA" x-open="browser" group-title="Live Events",[NCAA Men's Basketball] San Diego State Aztecs vs UCLA Bruins (Back up: FS1 SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cbb/2026-12-29/sdsu-ucla_540p
+
+#EXTINF:-1 tvg-chno="106" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Houston Rockets vs Los Angeles Lakers (Main)" tvg-logo="https://strmfree.st/thumbnails/basketball_houston-rockets-vs-los-angeles-lakers_Houston_Rockets_vs_Los_Angeles" x-open="browser" group-title="Live Events",[NBA] Houston Rockets vs Los Angeles Lakers (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/basketball/houston-rockets-vs-los-angeles-lakers1080p
+
+#EXTINF:-1 tvg-chno="107" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Houston Rockets vs Los Angeles Lakers (Back up: NBC HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_houston-rockets-vs-los-angeles-lakers_Houston_Rockets_vs_Los_Angeles" x-open="browser" group-title="Live Events",[NBA] Houston Rockets vs Los Angeles Lakers (Back up: NBC HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/hou-lal
+
+#EXTINF:-1 tvg-chno="108" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Houston Rockets vs Los Angeles Lakers (Back up: NBC SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_houston-rockets-vs-los-angeles-lakers_Houston_Rockets_vs_Los_Angeles" x-open="browser" group-title="Live Events",[NBA] Houston Rockets vs Los Angeles Lakers (Back up: NBC SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/hou-lal_540p
+
+#EXTINF:-1 tvg-chno="109" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Houston Rockets vs Los Angeles Lakers (Back up: Home HD)" tvg-logo="https://strmfree.st/thumbnails/basketball_houston-rockets-vs-los-angeles-lakers_Houston_Rockets_vs_Los_Angeles" x-open="browser" group-title="Live Events",[NBA] Houston Rockets vs Los Angeles Lakers (Back up: Home HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/hou-lal/home
+
+#EXTINF:-1 tvg-chno="110" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Houston Rockets vs Los Angeles Lakers (Back up: Home SD)" tvg-logo="https://strmfree.st/thumbnails/basketball_houston-rockets-vs-los-angeles-lakers_Houston_Rockets_vs_Los_Angeles" x-open="browser" group-title="Live Events",[NBA] Houston Rockets vs Los Angeles Lakers (Back up: Home SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nba/2026-12-29/hou-lal/home_540p
+
+#EXTINF:-1 tvg-chno="111" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Columbus Blue Jackets vs Montreal Canadiens (Main)" tvg-logo="https://strmfree.st/thumbnails/hockey_columbus-blue-jackets-vs-montreal-canadiens_Columbus_Blue_Jackets_vs_Montr" x-open="browser" group-title="Live Events",[NHL] Columbus Blue Jackets vs Montreal Canadiens (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/hockey/columbus-blue-jackets-vs-montreal-canadiens1080p
+
+#EXTINF:-1 tvg-chno="112" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Columbus Blue Jackets vs Montreal Canadiens (Back up: ESPN+ HD)" tvg-logo="https://strmfree.st/thumbnails/hockey_columbus-blue-jackets-vs-montreal-canadiens_Columbus_Blue_Jackets_vs_Montr" x-open="browser" group-title="Live Events",[NHL] Columbus Blue Jackets vs Montreal Canadiens (Back up: ESPN+ HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/cbj-mtl
+
+#EXTINF:-1 tvg-chno="113" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Columbus Blue Jackets vs Montreal Canadiens (Back up: ESPN+ SD)" tvg-logo="https://strmfree.st/thumbnails/hockey_columbus-blue-jackets-vs-montreal-canadiens_Columbus_Blue_Jackets_vs_Montr" x-open="browser" group-title="Live Events",[NHL] Columbus Blue Jackets vs Montreal Canadiens (Back up: ESPN+ SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/cbj-mtl_540p
+
+#EXTINF:-1 tvg-chno="114" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Dallas Stars vs Ottawa Senators (Main)" tvg-logo="https://strmfree.st/thumbnails/hockey_dallas-stars-vs-ottawa-senators_Dallas_Stars_vs_Ottawa_Senator" x-open="browser" group-title="Live Events",[NHL] Dallas Stars vs Ottawa Senators (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/hockey/dallas-stars-vs-ottawa-senators1080p
+
+#EXTINF:-1 tvg-chno="115" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Dallas Stars vs Ottawa Senators (Back up: ESPN+ HD)" tvg-logo="https://strmfree.st/thumbnails/hockey_dallas-stars-vs-ottawa-senators_Dallas_Stars_vs_Ottawa_Senator" x-open="browser" group-title="Live Events",[NHL] Dallas Stars vs Ottawa Senators (Back up: ESPN+ HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/dal-ott
+
+#EXTINF:-1 tvg-chno="116" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Dallas Stars vs Ottawa Senators (Back up: ESPN+ SD)" tvg-logo="https://strmfree.st/thumbnails/hockey_dallas-stars-vs-ottawa-senators_Dallas_Stars_vs_Ottawa_Senator" x-open="browser" group-title="Live Events",[NHL] Dallas Stars vs Ottawa Senators (Back up: ESPN+ SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/dal-ott_540p
+
+#EXTINF:-1 tvg-chno="117" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Nashville Predators vs Tampa Bay Lightning (Main)" tvg-logo="https://strmfree.st/thumbnails/hockey_nashville-predators-vs-tampa-bay-lightning_Nashville_Predators_vs_Tampa_B" x-open="browser" group-title="Live Events",[NHL] Nashville Predators vs Tampa Bay Lightning (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/hockey/nashville-predators-vs-tampa-bay-lightning1080p
+
+#EXTINF:-1 tvg-chno="118" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Nashville Predators vs Tampa Bay Lightning (Back up: The Spot - MTN HD)" tvg-logo="https://strmfree.st/thumbnails/hockey_nashville-predators-vs-tampa-bay-lightning_Nashville_Predators_vs_Tampa_B" x-open="browser" group-title="Live Events",[NHL] Nashville Predators vs Tampa Bay Lightning (Back up: The Spot - MTN HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/nsh-tb
+
+#EXTINF:-1 tvg-chno="119" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Nashville Predators vs Tampa Bay Lightning (Back up: The Spot - MTN SD)" tvg-logo="https://strmfree.st/thumbnails/hockey_nashville-predators-vs-tampa-bay-lightning_Nashville_Predators_vs_Tampa_B" x-open="browser" group-title="Live Events",[NHL] Nashville Predators vs Tampa Bay Lightning (Back up: The Spot - MTN SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/nsh-tb_540p
+
+#EXTINF:-1 tvg-chno="120" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Detroit Red Wings vs New York Rangers (Main)" tvg-logo="https://strmfree.st/thumbnails/hockey_detroit-red-wings-vs-new-york-rangers_Detroit_Red_Wings_vs_New_York_" x-open="browser" group-title="Live Events",[NHL] Detroit Red Wings vs New York Rangers (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/hockey/detroit-red-wings-vs-new-york-rangers1080p
+
+#EXTINF:-1 tvg-chno="121" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Detroit Red Wings vs New York Rangers (Back up: MSG HD)" tvg-logo="https://strmfree.st/thumbnails/hockey_detroit-red-wings-vs-new-york-rangers_Detroit_Red_Wings_vs_New_York_" x-open="browser" group-title="Live Events",[NHL] Detroit Red Wings vs New York Rangers (Back up: MSG HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/det-nyr
+
+#EXTINF:-1 tvg-chno="122" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Detroit Red Wings vs New York Rangers (Back up: MSG SD)" tvg-logo="https://strmfree.st/thumbnails/hockey_detroit-red-wings-vs-new-york-rangers_Detroit_Red_Wings_vs_New_York_" x-open="browser" group-title="Live Events",[NHL] Detroit Red Wings vs New York Rangers (Back up: MSG SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/det-nyr_540p
+
+#EXTINF:-1 tvg-chno="123" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Carolina Hurricanes vs Pittsburgh Penguins (Main)" tvg-logo="https://strmfree.st/thumbnails/hockey_carolina-hurricanes-vs-pittsburgh-penguins_Carolina_Hurricanes_vs_Pittsbu" x-open="browser" group-title="Live Events",[NHL] Carolina Hurricanes vs Pittsburgh Penguins (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/hockey/carolina-hurricanes-vs-pittsburgh-penguins1080p
+
+#EXTINF:-1 tvg-chno="124" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Carolina Hurricanes vs Pittsburgh Penguins (Back up: ESPN+ HD)" tvg-logo="https://strmfree.st/thumbnails/hockey_carolina-hurricanes-vs-pittsburgh-penguins_Carolina_Hurricanes_vs_Pittsbu" x-open="browser" group-title="Live Events",[NHL] Carolina Hurricanes vs Pittsburgh Penguins (Back up: ESPN+ HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/car-pit
+
+#EXTINF:-1 tvg-chno="125" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Carolina Hurricanes vs Pittsburgh Penguins (Back up: ESPN+ SD)" tvg-logo="https://strmfree.st/thumbnails/hockey_carolina-hurricanes-vs-pittsburgh-penguins_Carolina_Hurricanes_vs_Pittsbu" x-open="browser" group-title="Live Events",[NHL] Carolina Hurricanes vs Pittsburgh Penguins (Back up: ESPN+ SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/car-pit_540p
+
+#EXTINF:-1 tvg-chno="126" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Vegas Golden Knights vs Chicago Blackhawks (Main)" tvg-logo="https://strmfree.st/thumbnails/hockey_vegas-golden-knights-vs-chicago-blackhawks_Vegas_Golden_Knights_vs_Chicag" x-open="browser" group-title="Live Events",[NHL] Vegas Golden Knights vs Chicago Blackhawks (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/hockey/vegas-golden-knights-vs-chicago-blackhawks1080p
+
+#EXTINF:-1 tvg-chno="127" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Vegas Golden Knights vs Chicago Blackhawks (Back up: CHSN HD)" tvg-logo="https://strmfree.st/thumbnails/hockey_vegas-golden-knights-vs-chicago-blackhawks_Vegas_Golden_Knights_vs_Chicag" x-open="browser" group-title="Live Events",[NHL] Vegas Golden Knights vs Chicago Blackhawks (Back up: CHSN HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/vgk-chi
+
+#EXTINF:-1 tvg-chno="128" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Vegas Golden Knights vs Chicago Blackhawks (Back up: CHSN SD)" tvg-logo="https://strmfree.st/thumbnails/hockey_vegas-golden-knights-vs-chicago-blackhawks_Vegas_Golden_Knights_vs_Chicag" x-open="browser" group-title="Live Events",[NHL] Vegas Golden Knights vs Chicago Blackhawks (Back up: CHSN SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/vgk-chi_540p
+
+#EXTINF:-1 tvg-chno="129" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] San Jose Sharks vs Calgary Flames (Main)" tvg-logo="https://strmfree.st/thumbnails/hockey_san-jose-sharks-vs-calgary-flames_San_Jose_Sharks_vs_Calgary_Fla" x-open="browser" group-title="Live Events",[NHL] San Jose Sharks vs Calgary Flames (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/hockey/san-jose-sharks-vs-calgary-flames1080p
+
+#EXTINF:-1 tvg-chno="130" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] San Jose Sharks vs Calgary Flames (Back up: ESPN+ HD)" tvg-logo="https://strmfree.st/thumbnails/hockey_san-jose-sharks-vs-calgary-flames_San_Jose_Sharks_vs_Calgary_Fla" x-open="browser" group-title="Live Events",[NHL] San Jose Sharks vs Calgary Flames (Back up: ESPN+ HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/sj-cgy
+
+#EXTINF:-1 tvg-chno="131" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] San Jose Sharks vs Calgary Flames (Back up: ESPN+ SD)" tvg-logo="https://strmfree.st/thumbnails/hockey_san-jose-sharks-vs-calgary-flames_San_Jose_Sharks_vs_Calgary_Fla" x-open="browser" group-title="Live Events",[NHL] San Jose Sharks vs Calgary Flames (Back up: ESPN+ SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/sj-cgy_540p
+
+#EXTINF:-1 tvg-chno="132" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] St. Louis Blues vs Colorado Avalanche (Main)" tvg-logo="https://strmfree.st/thumbnails/hockey_st-louis-blues-vs-colorado-avalanche_St_Louis_Blues_vs_Colorado_Ava" x-open="browser" group-title="Live Events",[NHL] St. Louis Blues vs Colorado Avalanche (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/hockey/st-louis-blues-vs-colorado-avalanche1080p
+
+#EXTINF:-1 tvg-chno="133" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] St. Louis Blues vs Colorado Avalanche (Back up: Altitude Sports HD)" tvg-logo="https://strmfree.st/thumbnails/hockey_st-louis-blues-vs-colorado-avalanche_St_Louis_Blues_vs_Colorado_Ava" x-open="browser" group-title="Live Events",[NHL] St. Louis Blues vs Colorado Avalanche (Back up: Altitude Sports HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/stl-col
+
+#EXTINF:-1 tvg-chno="134" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] St. Louis Blues vs Colorado Avalanche (Back up: Altitude Sports SD)" tvg-logo="https://strmfree.st/thumbnails/hockey_st-louis-blues-vs-colorado-avalanche_St_Louis_Blues_vs_Colorado_Ava" x-open="browser" group-title="Live Events",[NHL] St. Louis Blues vs Colorado Avalanche (Back up: Altitude Sports SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/stl-col_540p
+
+#EXTINF:-1 tvg-chno="135" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] New Jersey Devils vs Utah Mammoth (Main)" tvg-logo="https://strmfree.st/thumbnails/hockey_new-jersey-devils-vs-utah-mammoth_New_Jersey_Devils_vs_Utah_Mamm" x-open="browser" group-title="Live Events",[NHL] New Jersey Devils vs Utah Mammoth (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/hockey/new-jersey-devils-vs-utah-mammoth1080p
+
+#EXTINF:-1 tvg-chno="136" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] New Jersey Devils vs Utah Mammoth (Back up: Utah 16 HD)" tvg-logo="https://strmfree.st/thumbnails/hockey_new-jersey-devils-vs-utah-mammoth_New_Jersey_Devils_vs_Utah_Mamm" x-open="browser" group-title="Live Events",[NHL] New Jersey Devils vs Utah Mammoth (Back up: Utah 16 HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/nj-uta
+
+#EXTINF:-1 tvg-chno="137" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] New Jersey Devils vs Utah Mammoth (Back up: Utah 16 SD)" tvg-logo="https://strmfree.st/thumbnails/hockey_new-jersey-devils-vs-utah-mammoth_New_Jersey_Devils_vs_Utah_Mamm" x-open="browser" group-title="Live Events",[NHL] New Jersey Devils vs Utah Mammoth (Back up: Utah 16 SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/nj-uta_540p
+
+#EXTINF:-1 tvg-chno="138" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Philadelphia Flyers vs Seattle Kraken (Main)" tvg-logo="https://strmfree.st/thumbnails/hockey_philadelphia-flyers-vs-seattle-kraken_Philadelphia_Flyers_vs_Seattle" x-open="browser" group-title="Live Events",[NHL] Philadelphia Flyers vs Seattle Kraken (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/hockey/philadelphia-flyers-vs-seattle-kraken1080p
+
+#EXTINF:-1 tvg-chno="139" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Philadelphia Flyers vs Seattle Kraken (Back up: KONG HD)" tvg-logo="https://strmfree.st/thumbnails/hockey_philadelphia-flyers-vs-seattle-kraken_Philadelphia_Flyers_vs_Seattle" x-open="browser" group-title="Live Events",[NHL] Philadelphia Flyers vs Seattle Kraken (Back up: KONG HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/phi-sea
+
+#EXTINF:-1 tvg-chno="140" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Philadelphia Flyers vs Seattle Kraken (Back up: KONG SD)" tvg-logo="https://strmfree.st/thumbnails/hockey_philadelphia-flyers-vs-seattle-kraken_Philadelphia_Flyers_vs_Seattle" x-open="browser" group-title="Live Events",[NHL] Philadelphia Flyers vs Seattle Kraken (Back up: KONG SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/phi-sea_540p
+
+#EXTINF:-1 tvg-chno="141" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Toronto Maple Leafs vs Anaheim Ducks (Main)" tvg-logo="https://strmfree.st/thumbnails/hockey_toronto-maple-leafs-vs-anaheim-ducks_Toronto_Maple_Leafs_vs_Anaheim" x-open="browser" group-title="Live Events",[NHL] Toronto Maple Leafs vs Anaheim Ducks (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/hockey/toronto-maple-leafs-vs-anaheim-ducks1080p
+
+#EXTINF:-1 tvg-chno="142" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Toronto Maple Leafs vs Anaheim Ducks (Back up: KCOP HD)" tvg-logo="https://strmfree.st/thumbnails/hockey_toronto-maple-leafs-vs-anaheim-ducks_Toronto_Maple_Leafs_vs_Anaheim" x-open="browser" group-title="Live Events",[NHL] Toronto Maple Leafs vs Anaheim Ducks (Back up: KCOP HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/tor-ana
+
+#EXTINF:-1 tvg-chno="143" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Toronto Maple Leafs vs Anaheim Ducks (Back up: KCOP SD)" tvg-logo="https://strmfree.st/thumbnails/hockey_toronto-maple-leafs-vs-anaheim-ducks_Toronto_Maple_Leafs_vs_Anaheim" x-open="browser" group-title="Live Events",[NHL] Toronto Maple Leafs vs Anaheim Ducks (Back up: KCOP SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/nhl/2026-12-29/tor-ana_540p
+
+#EXTINF:-1 tvg-chno="144" tvg-id="NFL.Dummy.us" tvg-name="[NFL] RedZone (Main)" tvg-logo="https://strmfree.st/thumbnails/football_dac18f6b-2340-4b28-b4fe-5f4682753764_RedZone" x-open="browser" group-title="Live Events",[NFL] RedZone (Main)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/football/redzone1080p
 
-#EXTINF:-1 tvg-chno="9" tvg-id="NFL.Dummy.us" tvg-name="[NCAAF] East Carolina Pirates vs South Carolina Gamecocks (Main)" tvg-logo="https://strmfree.st/thumbnails/football_east-carolina-pirates-vs-south-carolina-gamecocks_East_Carolina_Pirates_vs_South" x-open="browser" group-title="Live Events",[NCAAF] East Carolina Pirates vs South Carolina Gamecocks (Main)
+#EXTINF:-1 tvg-chno="145" tvg-id="NFL.Dummy.us" tvg-name="[NCAAF] East Carolina Pirates vs South Carolina Gamecocks (Main)" tvg-logo="https://strmfree.st/thumbnails/football_east-carolina-pirates-vs-south-carolina-gamecocks_East_Carolina_Pirates_vs_South" x-open="browser" group-title="Live Events",[NCAAF] East Carolina Pirates vs South Carolina Gamecocks (Main)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/football/east-carolina-pirates-vs-south-carolina-gamecocks1080p
 
-#EXTINF:-1 tvg-chno="10" tvg-id="Live.Event.us" tvg-name="[F1] Sky Sports F1 (Main)" tvg-logo="https://strmfree.st/thumbnails/racing_2e10eb11-1329-49b1-b671-c9f1c9a6785a_Sky_Sports_F1" x-open="browser" group-title="Live Events",[F1] Sky Sports F1 (Main)
+#EXTINF:-1 tvg-chno="146" tvg-id="NFL.Dummy.us" tvg-name="[NCAAF] Oklahoma State Cowboys vs Clemson Tigers (Main)" tvg-logo="https://strmfree.st/thumbnails/football_oklahoma-state-cowboys-vs-clemson-tigers_Oklahoma_State_Cowboys_vs_Clem" x-open="browser" group-title="Live Events",[NCAAF] Oklahoma State Cowboys vs Clemson Tigers (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/football/oklahoma-state-cowboys-vs-clemson-tigers1080p
+
+#EXTINF:-1 tvg-chno="147" tvg-id="NFL.Dummy.us" tvg-name="[NCAAF] Houston Cougars vs Oregon Ducks (Main)" tvg-logo="https://strmfree.st/thumbnails/football_houston-cougars-vs-oregon-ducks_Houston_Cougars_vs_Oregon_Duck" x-open="browser" group-title="Live Events",[NCAAF] Houston Cougars vs Oregon Ducks (Main)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://strmfree.st/embed/football/houston-cougars-vs-oregon-ducks1080p
+
+#EXTINF:-1 tvg-chno="148" tvg-id="NFL.Dummy.us" tvg-name="[NCAAF] Houston Cougars vs Oregon Ducks (Back up: ESPN HD)" tvg-logo="https://strmfree.st/thumbnails/football_houston-cougars-vs-oregon-ducks_Houston_Cougars_vs_Oregon_Duck" x-open="browser" group-title="Live Events",[NCAAF] Houston Cougars vs Oregon Ducks (Back up: ESPN HD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cfb/2026-12-29/hou-ore
+
+#EXTINF:-1 tvg-chno="149" tvg-id="NFL.Dummy.us" tvg-name="[NCAAF] Houston Cougars vs Oregon Ducks (Back up: ESPN SD)" tvg-logo="https://strmfree.st/thumbnails/football_houston-cougars-vs-oregon-ducks_Houston_Cougars_vs_Oregon_Duck" x-open="browser" group-title="Live Events",[NCAAF] Houston Cougars vs Oregon Ducks (Back up: ESPN SD)
+#EXTVLCOPT:http-referrer=https://strmfree.st/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://streamer.st/embed/cfb/2026-12-29/hou-ore_540p
+
+#EXTINF:-1 tvg-chno="150" tvg-id="Live.Event.us" tvg-name="[F1] Sky Sports F1 (Main)" tvg-logo="https://strmfree.st/thumbnails/racing_2e10eb11-1329-49b1-b671-c9f1c9a6785a_Sky_Sports_F1" x-open="browser" group-title="Live Events",[F1] Sky Sports F1 (Main)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/racing/skyf11080p
 
-#EXTINF:-1 tvg-chno="11" tvg-id="Live.Event.us" tvg-name="[SKY] Sky Sports Tennis (Main)" tvg-logo="https://strmfree.st/thumbnails/tennis_4a2030e3-f635-4c34-883b-9039d0d7a9d1_Sky_Sports_Tennis" x-open="browser" group-title="Live Events",[SKY] Sky Sports Tennis (Main)
+#EXTINF:-1 tvg-chno="151" tvg-id="Live.Event.us" tvg-name="[SKY] Sky Sports Tennis (Main)" tvg-logo="https://strmfree.st/thumbnails/tennis_4a2030e3-f635-4c34-883b-9039d0d7a9d1_Sky_Sports_Tennis" x-open="browser" group-title="Live Events",[SKY] Sky Sports Tennis (Main)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/tennis/skysportstennis1080p
 
-#EXTINF:-1 tvg-chno="12" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Main)" tvg-logo="https://strmfree.st/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Main)
+#EXTINF:-1 tvg-chno="152" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Main)" tvg-logo="https://strmfree.st/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Main)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/cricket/willow1080p
 
-#EXTINF:-1 tvg-chno="13" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Back up: Willow HD)" tvg-logo="https://strmfree.st/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Back up: Willow HD)
+#EXTINF:-1 tvg-chno="153" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Back up: Willow HD)" tvg-logo="https://strmfree.st/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Back up: Willow HD)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://streamer.st/embed/247-willow
 
-#EXTINF:-1 tvg-chno="14" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Back up: Willow SD)" tvg-logo="https://strmfree.st/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Back up: Willow SD)
+#EXTINF:-1 tvg-chno="154" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Back up: Willow SD)" tvg-logo="https://strmfree.st/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Back up: Willow SD)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://streamer.st/embed/247-willow_540p
 
-#EXTINF:-1 tvg-chno="15" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Back up: Willow 2 HD)" tvg-logo="https://strmfree.st/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Back up: Willow 2 HD)
+#EXTINF:-1 tvg-chno="155" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Back up: Willow 2 HD)" tvg-logo="https://strmfree.st/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Back up: Willow 2 HD)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://streamer.st/embed/247-willow-2
 
-#EXTINF:-1 tvg-chno="16" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Back up: Willow 2 SD)" tvg-logo="https://strmfree.st/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Back up: Willow 2 SD)
+#EXTINF:-1 tvg-chno="156" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Back up: Willow 2 SD)" tvg-logo="https://strmfree.st/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Back up: Willow 2 SD)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://streamer.st/embed/247-willow-2_540p
 
-#EXTINF:-1 tvg-chno="17" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Back up: Willow Sports HD)" tvg-logo="https://strmfree.st/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Back up: Willow Sports HD)
+#EXTINF:-1 tvg-chno="157" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Back up: Willow Sports HD)" tvg-logo="https://strmfree.st/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Back up: Willow Sports HD)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://streamer.st/embed/247-willow-sports
 
-#EXTINF:-1 tvg-chno="18" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Back up: Willow Sports SD)" tvg-logo="https://strmfree.st/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Back up: Willow Sports SD)
+#EXTINF:-1 tvg-chno="158" tvg-id="Live.Event.us" tvg-name="[WILLOW] Willow (Back up: Willow Sports SD)" tvg-logo="https://strmfree.st/thumbnails/cricket_ac38ed2a-92dd-4b08-be0b-3cfaefb09b98_Willow" x-open="browser" group-title="Live Events",[WILLOW] Willow (Back up: Willow Sports SD)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://streamer.st/embed/247-willow-sports_540p
 
-#EXTINF:-1 tvg-chno="19" tvg-id="Live.Event.us" tvg-name="[SKY] Sky Sports Cricket (Main)" tvg-logo="https://strmfree.st/thumbnails/cricket_227a620a-2548-499c-859d-d552d8c1efcf_Sky_Sports_Cricket" x-open="browser" group-title="Live Events",[SKY] Sky Sports Cricket (Main)
+#EXTINF:-1 tvg-chno="159" tvg-id="Live.Event.us" tvg-name="[SKY] Sky Sports Cricket (Main)" tvg-logo="https://strmfree.st/thumbnails/cricket_227a620a-2548-499c-859d-d552d8c1efcf_Sky_Sports_Cricket" x-open="browser" group-title="Live Events",[SKY] Sky Sports Cricket (Main)
 #EXTVLCOPT:http-referrer=https://strmfree.st/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://strmfree.st/embed/cricket/skysportscricket1080p
