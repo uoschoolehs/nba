@@ -1,53 +1,47 @@
 #EXTM3U
-# Last updated: 2026-12-31 19:00:11 Eastern Standard Time
+# Last updated: 2027-01-01 16:23:38 Eastern Standard Time
 # Browser-page directory: entries open event webpages, not direct media streams.
-#EXTINF:-1 group-title="NFL",Cincinnati Bengals vs Baltimore Ravens
-https://isportsurge.ws/watch/nfl/cincinnati-bengals-baltimore-ravens/449503048
-#EXTINF:-1 group-title="NCAA Men",Butler Bulldogs vs Connecticut Huskies
-https://isportsurge.ws/watch/ncaa/butler-bulldogs-connecticut-huskies/501926684
-#EXTINF:-1 group-title="NCAA Women",South Carolina Gamecocks vs Alabama Crimson Tide
-https://isportsurge.ws/watch/ncaa-women/alabama-crimson-tide-south-carolina-gamecocks/501955008
-#EXTINF:-1 group-title="NCAAF",Missouri Tigers vs Baylor Bears
-https://isportsurge.ws/watch/cfb/baylor-bears-missouri-tigers/502603540
-#EXTINF:-1 group-title="NBA",Sacramento Kings vs Brooklyn Nets
-https://isportsurge.ws/watch/nba/brooklyn-nets-sacramento-kings/501897192
-#EXTINF:-1 group-title="NCAA Men",Kennesaw State Owls vs Western Kentucky Hilltoppers
-https://isportsurge.ws/watch/ncaa/kennesaw-state-owls-western-kentucky-hilltoppers/501926100
-#EXTINF:-1 group-title="NCAA Women",Syracuse Orange vs North Carolina Tar Heels
-https://isportsurge.ws/watch/ncaa-women/north-carolina-tar-heels-syracuse-orange/501953840
-#EXTINF:-1 group-title="U20 World Championship Group B",Czechia U20 vs Canada U20
-https://isportsurge.ws/watch/u20-world-championship-group-b/czechia-u20-canada-u20/502613760
-#EXTINF:-1 group-title="NHL",Utah Mammoth vs Colorado Avalanche
-https://isportsurge.ws/watch/nhl/utah-mammoth-colorado-avalanche/502605876
-#EXTINF:-1 group-title="NCAA Men",Florida Atlantic Owls vs Charlotte 49ers
-https://isportsurge.ws/watch/ncaa/charlotte-49ers-florida-atlantic-owls/501925808
-#EXTINF:-1 group-title="Pwhl",Seattle Torrent vs New York Sirens
-https://isportsurge.ws/watch/pwhl/seattle-torrent-new-york-sirens/502619600
-#EXTINF:-1 group-title="NCAA Men",Creighton Bluejays vs Marquette Golden Eagles
-https://isportsurge.ws/watch/ncaa/creighton-bluejays-marquette-golden-eagles/501924640
-#EXTINF:-1 group-title="NCAAF",Ole Miss Rebels vs USC Trojans
-https://isportsurge.ws/watch/cfb/ole-miss-rebels-usc-trojans/502603248
-#EXTINF:-1 group-title="NCAA Women",Virginia Cavaliers vs Duke Blue Devils
-https://isportsurge.ws/watch/ncaa-women/virginia-cavaliers-duke-blue-devils/501956760
-#EXTINF:-1 group-title="NCAA Women",Ole Miss Rebels vs Oklahoma Sooners
-https://isportsurge.ws/watch/ncaa-women/ole-miss-rebels-oklahoma-sooners/501956468
-#EXTINF:-1 group-title="NCAA Men",Wichita State Shockers vs North Texas Mean Green
-https://isportsurge.ws/watch/ncaa/wichita-state-shockers-north-texas-mean-green/501927268
-#EXTINF:-1 group-title="NCAA Men",Gonzaga Bulldogs vs Cornell Big Red
-https://isportsurge.ws/watch/ncaa/cornell-big-red-gonzaga-bulldogs/501926976
-#EXTINF:-1 group-title="NHL",Calgary Flames vs Winnipeg Jets
-https://isportsurge.ws/watch/nhl/calgary-flames-winnipeg-jets/502606168
-#EXTINF:-1 group-title="NBA",New Orleans Pelicans vs Los Angeles Lakers
-https://isportsurge.ws/watch/nba/new-orleans-pelicans-los-angeles-lakers/501897484
-#EXTINF:-1 group-title="Pwhl",Minnesota Frost vs Hamilton Havoc
-https://isportsurge.ws/watch/pwhl/pwhl-hamilton-minnesota-frost/502619892
-#EXTINF:-1 group-title="NBA",Oklahoma City Thunder vs Miami Heat
-https://isportsurge.ws/watch/nba/miami-heat-oklahoma-city-thunder/501897776
-#EXTINF:-1 group-title="U20 World Championship Group A",USA U20 vs Sweden U20
-https://isportsurge.ws/watch/u20-world-championship-group-a/usa-u20-sweden-u20/502613176
-#EXTINF:-1 group-title="NHL",Dallas Stars vs New York Rangers
-https://isportsurge.ws/watch/nhl/new-york-rangers-dallas-stars/502606460
-#EXTINF:-1 group-title="NBA",Phoenix Suns vs New York Knicks
-https://isportsurge.ws/watch/nba/new-york-knicks-phoenix-suns/501898068
-#EXTINF:-1 group-title="NCAA Women",Vanderbilt Commodores vs Arkansas Razorbacks
-https://isportsurge.ws/watch/ncaa-women/vanderbilt-commodores-arkansas-razorbacks/501957344
+#EXTINF:-1 group-title="NCAA Men",Radford Highlanders vs Presbyterian Blue Hose
+https://isportsurge.ws/watch/ncaa/presbyterian-blue-hose-radford-highlanders/501989172
+#EXTINF:-1 group-title="NCAA Women",Penn State Lady Lions vs Oregon Ducks
+https://isportsurge.ws/watch/ncaa-women/penn-state-lady-lions-oregon-ducks/501997932
+#EXTINF:-1 group-title="NCAAF",Georgia Bulldogs vs Brigham Young Cougars
+https://isportsurge.ws/watch/cfb/georgia-bulldogs-brigham-young-cougars/502630696
+#EXTINF:-1 group-title="NHL",Anaheim Ducks vs New Jersey Devils
+https://isportsurge.ws/watch/nhl/new-jersey-devils-anaheim-ducks/502632448
+#EXTINF:-1 group-title="NHL",San Jose Sharks vs Philadelphia Flyers
+https://isportsurge.ws/watch/nhl/philadelphia-flyers-san-jose-sharks/502632740
+#EXTINF:-1 group-title="NCAA Men",Murray State Racers vs Drake Bulldogs
+https://isportsurge.ws/watch/ncaa/drake-bulldogs-murray-state-racers/501988880
+#EXTINF:-1 group-title="NHL",Chicago Blackhawks vs Boston Bruins
+https://isportsurge.ws/watch/nhl/chicago-blackhawks-boston-bruins/502632156
+#EXTINF:-1 group-title="NCAA Men",Siena Saints vs Iona Gaels
+https://isportsurge.ws/watch/ncaa/iona-gaels-siena-saints/501988588
+#EXTINF:-1 group-title="NHL",Nashville Predators vs Florida Panthers
+https://isportsurge.ws/watch/nhl/nashville-predators-florida-panthers/502631864
+#EXTINF:-1 group-title="NBA",Washington Wizards vs San Antonio Spurs
+https://isportsurge.ws/watch/nba/washington-wizards-san-antonio-spurs/501957636
+#EXTINF:-1 group-title="NCAA Men",Longwood Lancers vs Charleston Southern Buccaneers
+https://isportsurge.ws/watch/ncaa/longwood-lancers-charleston-southern-buccaneers/501989756
+#EXTINF:-1 group-title="NCAA Men",Belmont Bruins vs UIC Flames
+https://isportsurge.ws/watch/ncaa/uic-flames-belmont-bruins/501989464
+#EXTINF:-1 group-title="NHL",Pittsburgh Penguins vs Minnesota Wild
+https://isportsurge.ws/watch/nhl/pittsburgh-penguins-minnesota-wild/502633032
+#EXTINF:-1 group-title="NCAA Women",Bradley Braves vs Valparaíso Crusaders
+https://isportsurge.ws/watch/ncaa-women/valparaiso-crusaders-bradley-braves/501998808
+#EXTINF:-1 group-title="NCAA Men",Rider Broncs vs Fairfield Stags
+https://isportsurge.ws/watch/ncaa/rider-broncs-fairfield-stags/501990048
+#EXTINF:-1 group-title="NBA",Toronto Raptors vs Los Angeles Clippers
+https://isportsurge.ws/watch/nba/toronto-raptors-los-angeles-clippers/501958220
+#EXTINF:-1 group-title="NCAAF",Wake Forest Demon Deacons vs Texas Longhorns
+https://isportsurge.ws/watch/cfb/texas-longhorns-wake-forest-demon-deacons/502630988
+#EXTINF:-1 group-title="NBA",Milwaukee Bucks vs Philadelphia 76ers
+https://isportsurge.ws/watch/nba/philadelphia-76ers-milwaukee-bucks/501958512
+#EXTINF:-1 group-title="NBA",Houston Rockets vs Dallas Mavericks
+https://isportsurge.ws/watch/nba/houston-rockets-dallas-mavericks/501958804
+#EXTINF:-1 group-title="NBA",Utah Jazz vs Boston Celtics
+https://isportsurge.ws/watch/nba/utah-jazz-boston-celtics/501959096
+#EXTINF:-1 group-title="NCAA Women",Florida International Panthers vs New Mexico State Aggies
+https://isportsurge.ws/watch/ncaa-women/florida-international-panthers-new-mexico-state-aggies/502950436
+#EXTINF:-1 group-title="NCAA Women",Northern Kentucky Norse vs Youngstown State Penguins
+https://isportsurge.ws/watch/ncaa-women/northern-kentucky-norse-youngstown-state-penguins/502953064
